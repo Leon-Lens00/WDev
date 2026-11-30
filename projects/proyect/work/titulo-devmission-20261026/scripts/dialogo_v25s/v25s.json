@@ -1,0 +1,391 @@
+{
+ "format": "wc3-dialogue-studio",
+ "version": 1,
+ "name": "Llegada por escenario (v25s)",
+ "target": "1.27b",
+ "viewport": "gameplay",
+ "calibration": {
+  "version": 1,
+  "planeWidth": 91.5,
+  "planeHeight": 64.7,
+  "planeTop": 12.8,
+  "depth": 400,
+  "frustumWidth": 0.81,
+  "centerY": -0.49,
+  "source": "verified-10 / 1920x1080; one camera position"
+ },
+ "background": "terrain",
+ "lettersPerSecond": 30,
+ "punctuationPause": true,
+ "layout": {
+  "width": 68,
+  "bottom": 3,
+  "font": 2.45,
+  "color": "#e78691",
+  "leftColor": "#81c8e2"
+ },
+ "portraits": {
+  "left": {
+   "model": "paladin",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "CAIRNE",
+   "image": "reference-x"
+  },
+  "right": {
+   "model": "tauren",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "TAUREN",
+   "image": "reference-alia"
+  }
+ },
+ "messages": [
+  {
+   "id": "message-1",
+   "speaker": "right",
+   "text": "Anciano Cairne, este pantano huele peor que de costumbre. Y eso que ya olía a pescado de la semana pasada.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-2",
+   "speaker": "left",
+   "text": "Huele a natilla, joven. Natilla tubby. Hace años arrasó un mundo lejano, Tubbyland... y ahora una grieta la ha escupido aquí.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-3",
+   "speaker": "right",
+   "text": "¿Natilla? ¿El postre? Qué miedo... ¿Nos van a matar de un empacho?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-4",
+   "speaker": "left",
+   "text": "No te rías. Allí la comieron cuatro criaturas de colores, y el primero, Tinky Winky, acabó cazando a su propia familia. El virus va en cada cucharada.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-5",
+   "speaker": "right",
+   "text": "Ahora entiendo por qué los nagas se mueven así. Pensé que estaban bailando.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-6",
+   "speaker": "left",
+   "text": "Encontraron los barriles flotando en el templo y creyeron que era una ofrenda de las mareas. Se la comieron entera, con escamas y todo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-7",
+   "speaker": "right",
+   "text": "¿Hasta los mur'gul? Esos se comen cualquier cosa que no les muerda primero.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-8",
+   "speaker": "left",
+   "text": "Fueron los primeros. Ahora todos tienen la mirada vacía y un hambre que no se calma. Si llegan a la costa, Azeroth será otra Tubbyland.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-9",
+   "speaker": "right",
+   "text": "¿Y hay cura?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-10",
+   "speaker": "left",
+   "text": "En Tubbyland los supervivientes llevan diez años reuniendo muestras de la natilla infectada para hacerla. Nosotros haremos lo mismo: cada naga que caiga suelta la suya.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-11",
+   "speaker": "right",
+   "text": "O sea, que hay que vaciarles la barriga. Mi especialidad.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-12",
+   "speaker": "left",
+   "text": "Vendrán en oleadas, cada vez más grandes, y al final de cada una saldrán sus jefes. Que no te toquen: un arañazo basta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-13",
+   "speaker": "right",
+   "text": "Tranquilo, anciano. Yo sólo como hierba.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-14",
+   "speaker": "left",
+   "text": "Eso dijiste del pastel de la última feria. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-15",
+   "speaker": "right",
+   "text": "Anciano, otra vez los peruanos. Están en la plaza, saludando y pidiendo entrar en el grupo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-16",
+   "speaker": "left",
+   "text": "Esta vez es distinto. Mírales los ojos: blancos como la natilla tubby. El virus de Tubbyland ha llegado a la ciudadela.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-17",
+   "speaker": "right",
+   "text": "¿Natilla? Si ellos sólo comen arroz con pollo y ceviche.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-18",
+   "speaker": "left",
+   "text": "Alguien montó un puesto en el mercado: «Postre importado, receta secreta». Eran los barriles que cayeron por la grieta. Hicieron cola desde el amanecer.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-19",
+   "speaker": "right",
+   "text": "Una cola de horas por un postre gratis... Eso sí me lo creo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-20",
+   "speaker": "left",
+   "text": "Ahora el virus habla por ellos. Dicen que quieren unirse al grupo, pero es la natilla buscando bocas nuevas. Un abrazo y estás infectado.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-21",
+   "speaker": "right",
+   "text": "Antes también querían entrar al grupo. ¿Cómo sé que ahora es el virus?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-22",
+   "speaker": "left",
+   "text": "Porque antes traían comida. Ahora vienen a por ti.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-23",
+   "speaker": "right",
+   "text": "Buen argumento. ¿Y el grandote de la montaña? Ese ya era enorme antes de la natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-24",
+   "speaker": "left",
+   "text": "Ahora es enorme y tiene hambre. Los más fuertes saldrán al final de cada oleada para guiar a los demás.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-25",
+   "speaker": "right",
+   "text": "Si los vencemos, ¿vuelven a ser los vecinos de siempre?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-26",
+   "speaker": "left",
+   "text": "Si reunimos bastantes muestras para la cura, sí. Así que ni uno entra al grupo... al menos hasta que se curen.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-27",
+   "speaker": "right",
+   "text": "Entendido. Primero la cura, luego el grupo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-28",
+   "speaker": "left",
+   "text": "¡Que los ancestros nos guíen!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-29",
+   "speaker": "right",
+   "text": "Gold Port, anciano. Barcos, oro, mercaderes... y nadie regateando. Mala señal.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-30",
+   "speaker": "left",
+   "text": "Los mercaderes compraron un cargamento de «crema de Tubbyland» a un capitán sin nombre. La vendieron como postre de reyes.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-31",
+   "speaker": "right",
+   "text": "Déjame adivinar: era la natilla del virus.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-32",
+   "speaker": "left",
+   "text": "La misma. En Tubbyland, diez años después de la masacre, aún buscan una cura. Aquí bastó un banquete para infectar el puerto entero.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-33",
+   "speaker": "right",
+   "text": "¿También los caballeros? Creía que llevaban armadura hasta en la boca.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-34",
+   "speaker": "left",
+   "text": "Fueron los primeros en repetir. Ni la Luz protege de una segunda ración.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-35",
+   "speaker": "right",
+   "text": "¿Y los motores de asedio? No me digas que el motor también comió natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-36",
+   "speaker": "left",
+   "text": "El motor no, pero el que lo conduce sí. En este puerto todos son humanos: campesinos, fusileros, hechiceras... y todos tienen la misma hambre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-37",
+   "speaker": "right",
+   "text": "Dicen que en Tubbyland todo empezó con una aspiradora, Noo-Noo. ¿También ha cruzado?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-38",
+   "speaker": "left",
+   "text": "Todavía no. Si la ves, no la enchufes.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-39",
+   "speaker": "right",
+   "text": "Anotado. ¿Y qué hacemos con tanto oro?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-40",
+   "speaker": "left",
+   "text": "El oro es para armas y mejoras. Cada humano infectado que caiga deja su muestra; con ellas haremos la cura antes de que zarpe el próximo barco.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-41",
+   "speaker": "right",
+   "text": "Entonces a trabajar. Y si alguien me ofrece postre...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-42",
+   "speaker": "left",
+   "text": "...lo rechazas con los cuernos. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-43",
+   "speaker": "right",
+   "text": "Anciano, ¿qué hacemos en una aldea que no sale en ningún mapa? Casi me pierdo tres veces buscando la entrada.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-44",
+   "speaker": "left",
+   "text": "Por eso sigue en pie, joven. En su centro está el Pozo del Sol, cuya luz cura a quien lo protege. Pero míralo desde aquí: brilla morado.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-45",
+   "speaker": "right",
+   "text": "¿Morado? Eso no es luz de sol. Eso es natilla tubby con mala digestión.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-46",
+   "speaker": "left",
+   "text": "Casi. La grieta por la que cruzó la natilla no se cerró: ahora salen demonios, y su magia oscura está pudriendo el pozo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-47",
+   "speaker": "right",
+   "text": "¿Demonios? Con lo que me costó acostumbrarme a los nagas bailarines.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-48",
+   "speaker": "left",
+   "text": "Los manda Vulcanus, un señor del fuego que quiere la magia del pozo para él. Sin ella no habrá cura para nadie.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-49",
+   "speaker": "right",
+   "text": "Pues vamos directos al pozo. ¿Qué hacemos en la otra punta de la aldea?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-50",
+   "speaker": "left",
+   "text": "La aldea está partida en tres y los demonios entran por aquí, el oeste. Primero limpiamos esta zona; luego el este, y al final el centro.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-51",
+   "speaker": "right",
+   "text": "¿Y si dejo alguno vivo para después? Por cortesía.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-52",
+   "speaker": "left",
+   "text": "Entonces no cruzamos. Mientras quede un demonio en pie, el camino a la zona siguiente sigue cerrado. Sin jefe y sin nadie vivo, pasamos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-53",
+   "speaker": "right",
+   "text": "Zombis, banshees, esqueletos... ¿y al final de cada tanda, uno de sus jefes?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-54",
+   "speaker": "left",
+   "text": "Y al final, Vulcanus en persona con sus demonios de lava, junto al pozo. Si cae, el pozo volverá a brillar dorado.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-55",
+   "speaker": "right",
+   "text": "Entendido: limpiar, cruzar y que nadie toque el pozo. Y no beber de él sin permiso.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-56",
+   "speaker": "left",
+   "text": "Y nada de lavarte los cuernos en él. ¡Adelante!",
+   "presentation": "wide"
+  }
+ ],
+ "transition": {
+  "lineOpen": 150,
+  "unfold": 200,
+  "acquire": 300,
+  "loss": 300,
+  "fold": 150,
+  "lineClose": 150
+ }
+}

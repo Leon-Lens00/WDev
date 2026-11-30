@@ -1,0 +1,139 @@
+{
+ "format": "wc3-dialogue-studio",
+ "version": 1,
+ "name": "Cairne y el Tauren",
+ "target": "1.27b",
+ "viewport": "gameplay",
+ "calibration": {
+  "version": 1,
+  "planeWidth": 91.5,
+  "planeHeight": 64.7,
+  "planeTop": 12.8,
+  "depth": 400,
+  "frustumWidth": 0.81,
+  "centerY": -0.49,
+  "source": "verified-10 / 1920x1080; one camera position"
+ },
+ "background": "terrain",
+ "lettersPerSecond": 30,
+ "punctuationPause": true,
+ "layout": {
+  "width": 68,
+  "bottom": 3,
+  "font": 2.45,
+  "color": "#e78691",
+  "leftColor": "#81c8e2"
+ },
+ "portraits": {
+  "left": {
+   "model": "paladin",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "CAIRNE",
+   "image": "reference-x"
+  },
+  "right": {
+   "model": "tauren",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "TAUREN",
+   "image": "reference-alia"
+  }
+ },
+ "messages": [
+  {
+   "id": "message-1",
+   "speaker": "right",
+   "text": "Anciano Cairne, este lugar está demasiado callado. La gente nos mira desde las ventanas, pero nadie sale a recibirnos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-2",
+   "speaker": "left",
+   "text": "No son ellos quienes miran, joven. Algo les arrebató el cuerpo. Siento espíritus extraños aferrados a cada uno de ellos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-3",
+   "speaker": "right",
+   "text": "¿Espíritus? Ayer eran gente sencilla, como cualquiera... ¿Qué buscan aquí?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-4",
+   "speaker": "left",
+   "text": "Nos buscan a nosotros. Hablan por sus bocas para pedir un sitio en el grupo. Dirán que vienen en paz y que lucharán a nuestro lado.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-5",
+   "speaker": "right",
+   "text": "Si piden unirse, quizá podríamos escucharlos. Nunca le he negado el fuego a quien llega con hambre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-6",
+   "speaker": "left",
+   "text": "Esa es la trampa. Quien acepta su compañía les abre la puerta, y el espíritu salta a un cuerpo nuevo. Así cayeron los vecinos, uno tras otro.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-7",
+   "speaker": "right",
+   "text": "Entonces no hay nada que hablar. Ni uno solo entrará en el grupo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-8",
+   "speaker": "left",
+   "text": "Así es. Cuando los derribes oirás sus voces: gritan, ríen, se burlan. No habla el vecino; habla el espíritu que pierde su refugio.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-9",
+   "speaker": "right",
+   "text": "¿Y la gente a la que poseen?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-10",
+   "speaker": "left",
+   "text": "Al derribarlos, el espíritu suelta el cuerpo y vuelve a la tierra. Cada voz que oigas es alguien que recupera su descanso. No titubees.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-11",
+   "speaker": "right",
+   "text": "Vendrán en oleadas, ¿verdad? Cada vez más.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-12",
+   "speaker": "left",
+   "text": "Y al final vendrá el que los guía, el más fuerte de todos. Resiste, toma lo que encuentres y prepárate para él.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-13",
+   "speaker": "right",
+   "text": "Que vengan. Mis cuernos están listos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-14",
+   "speaker": "left",
+   "text": "Que los ancestros nos guíen. ¡Adelante!",
+   "presentation": "wide"
+  }
+ ],
+ "transition": {
+  "lineOpen": 150,
+  "unfold": 200,
+  "acquire": 300,
+  "loss": 300,
+  "fold": 150,
+  "lineClose": 150
+ }
+}

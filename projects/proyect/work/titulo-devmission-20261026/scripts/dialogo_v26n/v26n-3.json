@@ -1,0 +1,307 @@
+{
+ "format": "wc3-dialogue-studio",
+ "version": 1,
+ "name": "Selva y templo Zandalari con dinosaurios y epílogo del comienzo (v26n, tercer juego)",
+ "target": "1.27b",
+ "viewport": "gameplay",
+ "calibration": {
+  "version": 1,
+  "planeWidth": 91.5,
+  "planeHeight": 64.7,
+  "planeTop": 12.8,
+  "depth": 400,
+  "frustumWidth": 0.81,
+  "centerY": -0.49,
+  "source": "verified-10 / 1920x1080; one camera position"
+ },
+ "background": "terrain",
+ "lettersPerSecond": 30,
+ "punctuationPause": true,
+ "layout": {
+  "width": 68,
+  "bottom": 3,
+  "font": 2.45,
+  "color": "#e78691",
+  "leftColor": "#81c8e2"
+ },
+ "portraits": {
+  "left": {
+   "model": "paladin",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "CAIRNE",
+   "image": "reference-x"
+  },
+  "right": {
+   "model": "tauren",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "TAUREN",
+   "image": "reference-alia"
+  }
+ },
+ "messages": [
+  {
+   "id": "message-1",
+   "speaker": "right",
+   "text": "¡Por fin, Zandalar! Anciano, en esta selva hay mariposas del tamaño de mi cabeza. ¿Se comen?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-2",
+   "speaker": "left",
+   "text": "Ni lo pienses. Al fondo de esta selva está el templo de mis visiones. Desde allí late el poder que mantiene abierta la grieta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-3",
+   "speaker": "right",
+   "text": "¿Y esos tambores? Suenan a fiesta. ¿Nos han invitado?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-4",
+   "speaker": "left",
+   "text": "Son orcos de la Horda, acampados para proteger a los Zandalari. Y no vienen solos: arrean dinosaurios de la selva con sus tambores.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-5",
+   "speaker": "right",
+   "text": "¿Orcos con natilla? Ahora entiendo por qué gruñen más de lo normal. Yo también gruño antes de comer.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-6",
+   "speaker": "left",
+   "text": "Evo los vuelve sordos al dolor, a orcos y a bestias. Un raptor infectado no se cansa nunca. No dejes que te rodeen.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-7",
+   "speaker": "right",
+   "text": "¿Y qué hay en ese templo? ¿Un tesoro troll? ¿Un banquete?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-8",
+   "speaker": "left",
+   "text": "Un altar de los loa, los dioses troll. EVO lo usa para alimentar a Evo con su poder. Si lo logra, Evo dejará de ser un virus: será un dios.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-9",
+   "speaker": "right",
+   "text": "¿Un dios de natilla? Ése sí me lo como entero... con permiso de los loa.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-10",
+   "speaker": "left",
+   "text": "Ni con permiso. Primero, la selva: orcos y dinosaurios cierran el camino. Cuando caigan sus jefes, el sendero al templo quedará libre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-11",
+   "speaker": "right",
+   "text": "Orcos, raptores, tricerátops con cuernos... ¿Algo más que deba saber?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-12",
+   "speaker": "left",
+   "text": "Que el rey de esta selva es un tiranosaurio. Evo probó su sangre y ahora obedece al tambor de los orcos. Hace temblar el suelo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-13",
+   "speaker": "right",
+   "text": "¿Un tiranosaurio? Dime que es herbívoro. Como yo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-14",
+   "speaker": "left",
+   "text": "Eso dijiste del pastel de la feria. ¡Por los ancestros, adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-15",
+   "speaker": "right",
+   "text": "El templo, anciano. Escaleras, estatuas, serpientes de piedra... y un zumbido que me revuelve el estómago. Y no es hambre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-16",
+   "speaker": "left",
+   "text": "Es el poder del altar. EVO ya empezó el ritual: la grieta se abre más con cada latido. Hay que detenerlo antes de que termine.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-17",
+   "speaker": "right",
+   "text": "¿Y esos elfos de pelo dorado en la entrada? ¿Son guías turísticos?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-18",
+   "speaker": "left",
+   "text": "Elfos de sangre, hambrientos de magia. EVO les prometió el altar, y los Zandalari les prestaron sus bestias: raptores y saurios del templo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-19",
+   "speaker": "right",
+   "text": "¿Elfos hambrientos con lagartos gigantes? Por fin alguien que me entiende... y alguien que me quiere comer.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-20",
+   "speaker": "left",
+   "text": "Con Evo dentro, su hambre nunca se calma: beben magia y natilla a la vez. Sus hechiceros son lo peor; derríbalos primero.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-21",
+   "speaker": "right",
+   "text": "¿Y quién dirige el ritual? ¿El del emblema de tres letras?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-22",
+   "speaker": "left",
+   "text": "Un sacerdote de EVO, junto al altar. Mientras quede uno de los suyos en pie, el ritual sigue. Cada caído lo debilita.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-23",
+   "speaker": "right",
+   "text": "Entonces cada elfo que cae es un latido menos. Me gusta esta cuenta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-24",
+   "speaker": "left",
+   "text": "Y cada muestra que suelten servirá para la cura. Este templo guarda el origen de Evo y la forma de pararlo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-25",
+   "speaker": "right",
+   "text": "Después de esto, ¿vacaciones? Conozco una playa en el Caribe... sin elfos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-26",
+   "speaker": "left",
+   "text": "Primero el altar. Lo guarda un espinosaurio, y las bestias cargan escaleras abajo. Mantente lejos del borde y cerca de mí.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-27",
+   "speaker": "right",
+   "text": "Lejos del borde, cerca de ti y lejos de la natilla. Entendido.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-28",
+   "speaker": "left",
+   "text": "Por todos los que cayeron desde el pantano. ¡Adelante, joven!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-29",
+   "speaker": "right",
+   "text": "¡El altar se apagó! Se acabó el zumbido. ¿Ganamos? ¿Ya puedo volver a comer postre?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-30",
+   "speaker": "left",
+   "text": "Detuvimos el ritual, joven. Mira las muestras: nagas, peruanos, humanos, demonios, elfos, muertos, pingüinos, orcos, elfos de sangre y dinosaurios.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-31",
+   "speaker": "right",
+   "text": "Toda una carta de postres. ¿Y ya está? ¿Evo se acabó?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-32",
+   "speaker": "left",
+   "text": "No. El altar no creaba el poder: lo recibía. Algo al otro lado de la grieta lo alimentaba, y al cortarlo... ha notado que existimos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-33",
+   "speaker": "right",
+   "text": "¿Notado? ¿Como cuando me pillan comiendo antes de la cena?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-34",
+   "speaker": "left",
+   "text": "Peor. El sacerdote de EVO, antes de caer, gritó un nombre: Typhon, el gemelo de la tormenta. EVO sólo era su mensajero.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-35",
+   "speaker": "right",
+   "text": "¿El de las tormentas del Caribe? ¿El de la motosierra?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-36",
+   "speaker": "left",
+   "text": "El mismo, y donde va Typhon va Pazuzu. Azeroth era su campo de pruebas: la natilla se probaba en cada pueblo para su verdadero ejército.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-37",
+   "speaker": "right",
+   "text": "O sea, que tumbamos la tienda... y la tienda era una sucursal.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-38",
+   "speaker": "left",
+   "text": "Exacto. Con estas muestras haremos la primera cura, pero no basta: hay que cruzar la grieta y llegar a la vieja fábrica de natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-39",
+   "speaker": "right",
+   "text": "¿A Tubbyland? ¿Donde todo empezó con una aspiradora?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-40",
+   "speaker": "left",
+   "text": "Con los Militares, sus tanques y todo lo aprendido. Esto no ha sido el final, joven: apenas es el comienzo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-41",
+   "speaker": "right",
+   "text": "Entonces me llevo provisiones. Y si veo a Noo-Noo, esta vez sí la enchufo... para aspirar natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-42",
+   "speaker": "left",
+   "text": "Primero descansa. Hoy Azeroth respira; mañana, Tubbyland.",
+   "presentation": "wide"
+  }
+ ],
+ "transition": {
+  "lineOpen": 150,
+  "unfold": 200,
+  "acquire": 300,
+  "loss": 300,
+  "fold": 150,
+  "lineClose": 150
+ }
+}

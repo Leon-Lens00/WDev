@@ -18,6 +18,14 @@ env = config.environment()
 log = ROOT / 'runtime/logs/modern-ydwe'
 log.mkdir(parents=True, exist_ok=True)
 env['DXVK_LOG_PATH'] = str(log)
+# 28/11/2026, Leon: las pruebas se lanzan siempre con MangoHud (FPS y memoria del proceso encima del juego).
+# MANGOHUD=0 en el entorno lo desactiva; sin lib32-mangohud no se pide.
+if env.get('MANGOHUD') != '0' and Path('/usr/share/vulkan/implicit_layer.d').is_dir() and \
+        any('mangohud' in f.name.lower() for f in Path('/usr/share/vulkan/implicit_layer.d').iterdir()) and \
+        any('mangohud' in f.name.lower() for f in Path('/usr/lib32').iterdir()):
+    env['MANGOHUD'] = '1'
+    env.setdefault('MANGOHUD_CONFIG', 'fps,frametime=0,procmem,procmem_shared=0,procmem_virt,ram,cpu_stats=0,'
+                   'gpu_stats=0,position=top-right,font_size=20,background_alpha=0.4')
 capa = Path(__file__).resolve().parent.parent / 'rastreo'
 sys.path.insert(0, str(capa))
 from preflight import trace_game, wait_detached_game
