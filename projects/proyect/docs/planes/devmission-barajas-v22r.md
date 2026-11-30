@@ -199,3 +199,71 @@ Leon juega v22w-prueba varias rondas (incluye lo de v22r, v22s y v22t):
 - notar Estallido, Marea creciente y las del jefe.
 
 Con eso termina el rework de barajas; después, calibrar con lo que se vea en partida.
+
+## v23a: Refrescar como botón (23/11/2026)
+
+Leon: "en las mejoras de habilidades esto agregalo de forma compacta en la esquina superior izquierda, como boton
+pequenio pero algo largo ... y asi se aprovecha una carta mas de seleccion ... tambien agregaremos esa para las armas".
+Sobre v22z (ciudad de pattack). `scripts/v23a.py`, `hacer-v23a.sh`; sólo el j.
+- Botón "Refrescar (N)" de 210 × 46 en (215, 150), trackable 53, texto en `Cua_TCompra[0]` (sin texttag nuevo). Sale en
+  las cartas del héroe y de Armas; gris sin refrescos.
+- Héroe: 5 cartas por paso (reparto, pasos guardados, pulls extra, puesta al día y manos compradas, con `HerC_H5C/Q/T`).
+- Armas: `ArmC_Refrescar` reparte 5 nuevas; en mano comprada, con la calidad de su pull.
+- Los dos usan los mismos `Her_Refrescos` (2 al empezar, +1 cada 2 oleadas) y cuestan 1 de suerte. Elección mía; Leon
+  puede pedir un contador aparte para Armas.
+- Registro de prueba: "refrescar heroe/armas j… quedan … suerte …".
+- v23a `c6346a6b…`, v23a-prueba `8e616161…`; pJASS correcto, j reextraído igual, sólo cambia el j. **Validated**; sin jugar.
+- 23/11: Leon jugó v23a-prueba ("va bien"). El registro muestra un refresco del héroe en el paso 3 y las 5 cartas por
+  paso; el refresco de Armas no se usó, sigue sin comprobar. **Tested in map** para el botón y el héroe.
+
+## v23b: Refrescar sin suerte (23/11/2026)
+
+Leon: "va bien, solo que ya no quitara la suerte". `scripts/v23b.py` quita las dos restas de `Her_Suerte` (héroe y
+Armas); el resto igual que v23a. v23b `f589c71d…`, v23b-prueba `93e7b401…`; pJASS correcto, sólo cambia el j.
+**Validated**; sin jugar.
+
+## v23f: Mutación Evo sin niveles (23/11/2026)
+
+Leon, tras v23d: "mejoras de unidad beneficiara a elite y boss, mejora de elite, beneficiara a elite y boss, y la de
+boss solo que queda con la de boss, ahi iria mejoras como de vida amplificacion y tema asi". `scripts/v23f.py`.
+
+- Sin niveles: cada mutación elegida entra completa (`Cua_Activa` 3, o +3 si ya estaba activa, que refuerza ×2…).
+  Pacto mutante suma 3; Purga resta 3.
+- Por paso se eligen 2 de cada grupo (`Cua_Elegido` y `Cua_Elegido2`, primera marcada con anillo dorado). El
+  recuento (`Cua_GanaUna`) da 2 ganadoras por grupo (`Cua_Gana[k]` y `Cua_Gana[3+k]`).
+- Alcance (`Mut_Aparece`): unidad → todos; élite → élites y jefe; jefe → jefe. `Mut_Muere` (Estallido, Último
+  aliento) también para élites y jefe.
+- Nuevas: jefe 142-147 (Amplificación, Coraza ancestral, Ira, Paso firme, Gigante, Tirano), élite 148-149 (Élite
+  blindada, Élite regenerante). Mut_V: 38.
+- v23f `c7d00eb5…`, v23f-prueba `f1b91329…`; **Validated**; sin jugar. Por comprobar en pantalla el resultado con dos
+  nombres por columna.
+
+## v23g: dos barajas, pulls iguales y oro fijo (23/11/2026)
+
+Leon tras jugar v23f: resultado con 2 mutaciones mal colocado, nombre del jefe lejos de su barra, mutaciones demasiado
+fuertes fuera de su categoría, pulls distintos según la fuente, tres barajas de precio distinto. Elegido: oro fijo por
+wave, enemigos −50 % de daño, alcance por escala en todos los enemigos. Fuentes `scripts/v23g.py`,
+`scripts/objetos_v23g.py`, `scripts/hacer-v23g.sh`.
+
+- Resultado de Mutación Evo: nombre en dorado delante de cada descripción; el texto se coloca por renglones
+  (`Mut_Lineas`, 15 px por renglón a 0,0145) porque el texttag crece hacia arriba desde el último.
+- Nombre del jefe: y 192 → 170.
+- Mutaciones de comunes al 35 % en élites y jefe; de élite al 50 % en el jefe (vida, daño, velocidad, armadura,
+  ataque, regeneración, pasivas al azar a la mitad con mínimo 1, Estallido y Último aliento). Espinas sin escalar.
+  Las descripciones de las cartas siguen diciendo el valor completo.
+- Pulls: First blood, MVP, rachas y baraja de habilidades: calidad por suerte sin mínimo y la misma carta rara.
+- Compra: «Baraja de armas» (una elección más de Armas, hasta 8) y «Baraja de habilidades» (un paso más del héroe,
+  hasta 5 extra), 100 cada una; el botón central desaparece. La cola HerC de v20z queda sin uso.
+- Economía: 200 por wave, 0 al empezar, sin oro por baja ni en bolsas (muestran «Bolsa n/5»); Botín, Codicia y Bolsa
+  doble dejan de salir; Interés y reembolso siguen sumando.
+- Hashes: v23g `457014bf…`, v23g-prueba `d4f1f5fa…`. Estado: **Validated** (pJASS, reextracción, mpq verify). Sin jugar.
+
+## v23h: la mitad de enemigos, comunes más tanques (23/11/2026)
+
+Leon: menos unidades para que no haya lag, con más vida para compensar; élites y jefe igual. `scripts/v23h.py`.
+- Cada tipo común trae la mitad (redondeo arriba) antes de Horda / Pocos pero fuertes; límite en el mapa
+  min(⌈5·n·J/2⌉, 120); refuerzos de las llamadas del jefe a la mitad.
+- Comunes con el doble de vida; sus mutaciones de vida se suman sobre la vida doble (f' = 2f + 1).
+- Umbrales de racha a la mitad (20…300, luego cada 50; multikill 8/14/23/35, luego cada 8; «perdió su racha» desde 20).
+- Élites por evento y bolsas ya iban en proporción a DevWave_Total; formas por puntos también.
+- Hashes: v23h `0485eca8…`, v23h-prueba `34814dbf…`. **Validated**; sin jugar.
