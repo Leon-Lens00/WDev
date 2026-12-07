@@ -1,0 +1,475 @@
+{
+ "format": "wc3-dialogue-studio",
+ "version": 1,
+ "name": "Diálogos de llegada con todos los personajes (v30g, juego 1)",
+ "target": "1.27b",
+ "viewport": "gameplay",
+ "calibration": {
+  "version": 1,
+  "planeWidth": 91.5,
+  "planeHeight": 64.7,
+  "planeTop": 12.8,
+  "depth": 400,
+  "frustumWidth": 0.81,
+  "centerY": -0.49,
+  "source": "verified-10 / 1920x1080; one camera position"
+ },
+ "background": "terrain",
+ "lettersPerSecond": 30,
+ "punctuationPause": true,
+ "layout": {
+  "width": 68,
+  "bottom": 3,
+  "font": 2.45,
+  "color": "#e78691",
+  "leftColor": "#81c8e2"
+ },
+ "portraits": {
+  "left": {
+   "model": "paladin",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "CAIRNE",
+   "image": "reference-x"
+  },
+  "right": {
+   "model": "tauren",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "TAUREN",
+   "image": "reference-alia"
+  }
+ },
+ "messages": [
+  {
+   "id": "message-1",
+   "speaker": "right",
+   "text": "Anciano Cairne, este pantano huele peor que de costumbre. Y eso que ya olía a pescado de la semana pasada.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-2",
+   "speaker": "left",
+   "text": "Huele a natilla, joven. Natilla tubby, de un mundo lejano llamado Tubbyland. Una grieta la ha escupido aquí, barril a barril.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-3",
+   "speaker": "right",
+   "text": "Natilla o no, aquí huele a presa. Mur'guls, nagas... y algo dulce que les corre por la sangre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-4",
+   "speaker": "left",
+   "text": "Esa cosa dulce es Evo. No sólo enferma: aprende. Cada bocado vuelve a los nagas más listos y más fuertes.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-5",
+   "speaker": "right",
+   "text": "¿Una natilla que aprende? Yo llevo años entrenando y sigo sin aprender a cocinar.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-6",
+   "speaker": "left",
+   "text": "Por eso Cairne nos llamó a todos. Ningún guerrero solo puede con algo que se adapta a cada golpe.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-7",
+   "speaker": "right",
+   "text": "¿A todos? Yo vine porque me prometieron frío. Esto es una sopa caliente con mosquitos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-8",
+   "speaker": "left",
+   "text": "Verás nagas que cambian en plena batalla: uno cualquiera, luego un élite y al final un jefe. Evo los va subiendo de rango.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-9",
+   "speaker": "right",
+   "text": "¿Y hay cura?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-10",
+   "speaker": "left",
+   "text": "Con muestras de natilla infectada se hace la cura. Y los espíritus me muestran un templo troll en Zandalar, donde late lo que alimenta la grieta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-11",
+   "speaker": "right",
+   "text": "Muestras, templo... Yo sólo oí «cazar». Que salgan de tres en tres, que yo los cuento.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-12",
+   "speaker": "left",
+   "text": "Vendrán en tandas, y cada jefe llamará a los suyos y los lanzará hacia nosotros. Que no os toquen: un arañazo basta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-13",
+   "speaker": "right",
+   "text": "Tranquilo, anciano. Yo sólo como hierba.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-14",
+   "speaker": "left",
+   "text": "Eso dijiste del pastel de la última feria. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-15",
+   "speaker": "right",
+   "text": "Anciano, otra vez los peruanos. Están en la plaza, saludando y pidiendo entrar en el grupo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-16",
+   "speaker": "left",
+   "text": "Esta vez es distinto. Mírales los ojos: blancos como la natilla. Evo ha llegado a la ciudadela.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-17",
+   "speaker": "right",
+   "text": "¿Peruanos? Esperaba un rival digno de mis esferas, no una fiesta de barrio.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-18",
+   "speaker": "left",
+   "text": "No te confíes, mago. Patrullan en grupo y cubren las esquinas. Evo los organiza como a una milicia.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-19",
+   "speaker": "left",
+   "text": "Alguien montó un puesto en el mercado: «Postre importado, receta secreta». Eran los barriles de la grieta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-20",
+   "speaker": "right",
+   "text": "Y harían cola desde el amanecer. Una cola de horas por un postre gratis... Eso sí me lo creo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-21",
+   "speaker": "left",
+   "text": "Lo raro es quién lo atendía: gente con un emblema de tres letras, E-V-O. En Tubbyland, los Militares llevamos años contra ellos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-22",
+   "speaker": "left",
+   "text": "Los Evolucionistas. Tomaron la vieja fábrica de natilla de Tubbyland para convertirla en armas.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-23",
+   "speaker": "right",
+   "text": "¿Armas de natilla? ¿Qué disparan, flanes?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-24",
+   "speaker": "left",
+   "text": "Disparan a sus propios vecinos. Las almas de esta ciudadela ya hacen cola... pero no para el postre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-25",
+   "speaker": "right",
+   "text": "Antes también querían entrar al grupo. ¿Cómo sé que ahora es el virus?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-26",
+   "speaker": "left",
+   "text": "Porque antes traían comida. Ahora vienen a por ti. Y hasta el Peruano de siempre camina sin pulso: Evo ya no distingue vivos de muertos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-27",
+   "speaker": "right",
+   "text": "Vivo o muerto, un meteorito los iguala a todos. Que empiece la función.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-28",
+   "speaker": "left",
+   "text": "Primero la cura, luego el grupo. ¡Que los ancestros nos guíen hasta ese templo!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-29",
+   "speaker": "right",
+   "text": "Gold Port, anciano. Barcos, oro, mercaderes... y nadie regateando. Mala señal.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-30",
+   "speaker": "left",
+   "text": "Peor que mala. Esos rasos y fusileros forman como una guarnición de verdad. Alguien los entrenó, y con natilla de por medio.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-31",
+   "speaker": "left",
+   "text": "Los mercaderes compraron un cargamento de «crema de Tubbyland» a un capitán sin nombre. La vendieron como postre de reyes.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-32",
+   "speaker": "right",
+   "text": "Déjame adivinar: el capitán llevaba un emblema de tres letras.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-33",
+   "speaker": "left",
+   "text": "E-V-O, bordado en la vela. Es su táctica: prueban la natilla en cada pueblo para ver en quién evoluciona mejor.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-34",
+   "speaker": "right",
+   "text": "Y en los humanos crece deprisa. Las hechiceras ya lanzan hechizos que no aprendieron en ninguna academia.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-35",
+   "speaker": "right",
+   "text": "¿Y los motores de asedio? No me digas que el motor también comió natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-36",
+   "speaker": "left",
+   "text": "El motor no, pero el que lo conduce sí. Y el grifo de arriba es apoyo aéreo. Os marco los objetivos: primero los que disparan.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-37",
+   "speaker": "right",
+   "text": "Del cielo me encargo yo. Ningún grifo vuela más alto que el fuego.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-38",
+   "speaker": "left",
+   "text": "Cuanto más dura la batalla, más grandes salen sus jefes: Evo aprende de cada caído.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-39",
+   "speaker": "right",
+   "text": "Dicen que en Tubbyland todo empezó con una aspiradora, Noo-Noo. ¿También ha cruzado?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-40",
+   "speaker": "left",
+   "text": "Todavía no. Y si la ves, no la enchufes. Es una orden.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-41",
+   "speaker": "left",
+   "text": "El oro es para armas y mejoras. Cada humano deja su muestra, y la ruta del capitán acaba donde mis visiones: en Zandalar.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-42",
+   "speaker": "left",
+   "text": "Entonces, en marcha. ¡Formación y adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-43",
+   "speaker": "right",
+   "text": "Anciano, ¿qué hacemos en una aldea que no sale en ningún mapa? Casi me pierdo tres veces buscando la entrada.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-44",
+   "speaker": "left",
+   "text": "Por eso sigue en pie, joven. En su centro está el Pozo del Sol, cuya luz cura a quien lo protege.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-45",
+   "speaker": "right",
+   "text": "Pero mirad su luz: brilla morada. Yo nací de un fuego como ése, y ahora está enfermo. Lo siento arder mal desde aquí.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-46",
+   "speaker": "right",
+   "text": "¿Morado? Eso no es luz de sol. Eso es natilla tubby con mala digestión.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-47",
+   "speaker": "right",
+   "text": "Casi. La grieta no se cerró: ahora salen demonios, y Evo se les ha metido dentro. Su magia oscura está pudriendo el pozo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-48",
+   "speaker": "left",
+   "text": "Demonios... Sus almas no van a ningún sitio, vuelven al vacío. Al menos no dejan papeleo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-49",
+   "speaker": "left",
+   "text": "Los manda Vulcanus, un señor del fuego. Quiere la magia del pozo para que Evo evolucione más deprisa. Sin el pozo no habrá cura.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-50",
+   "speaker": "right",
+   "text": "¿Un señor del fuego? Que traiga su lava. Yo traeré un sol entero.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-51",
+   "speaker": "right",
+   "text": "La aldea está partida en tres y los demonios entran por el oeste. Primero esta zona, luego el este y al final el centro.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-52",
+   "speaker": "right",
+   "text": "¿Y si dejo alguno vivo para después? Por cortesía.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-53",
+   "speaker": "left",
+   "text": "Entonces no cruzamos. Mientras quede un demonio en pie, el camino a la zona siguiente sigue cerrado.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-54",
+   "speaker": "left",
+   "text": "Ya me encargo de que no quede ninguno. Es mi especialidad.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-55",
+   "speaker": "right",
+   "text": "Si Vulcanus cae, el pozo brillará dorado y su luz señalará el camino al templo. Yo lo encenderé de nuevo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-56",
+   "speaker": "left",
+   "text": "Y nada de lavarte los cuernos en él, joven. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-57",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-58",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-59",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-60",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-61",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-62",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-63",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-64",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-65",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-66",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-67",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-68",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-69",
+   "speaker": "right",
+   "text": "...",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-70",
+   "speaker": "left",
+   "text": "...",
+   "presentation": "wide"
+  }
+ ],
+ "transition": {
+  "lineOpen": 150,
+  "unfold": 200,
+  "acquire": 300,
+  "loss": 300,
+  "fold": 150,
+  "lineClose": 150
+ }
+}

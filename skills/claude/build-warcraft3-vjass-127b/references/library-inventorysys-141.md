@@ -57,6 +57,39 @@ For conversation layout and measured texttag wrapping/clipping, consult [texttag
 
 Before production use, test simultaneous panels on two 1.27b clients; repeat open/close/page/equip/sell/drop; destroy controls with pending clicks; vary resolution, camera position, and terrain height; measure timer/unit/instance growth. These are targeted next checks, not tests already performed.
 
+## Hiding one player's pieces from the others: local scale, not alpha (Dev Mission v32n, 06/12/2026)
+
+InventorySys hides each player's interface from everyone else with a **local scale**, not with vertex alpha:
+
+```jass
+function UserInterface___LocalReal takes player p, real forPlayer, real default returns real
+    if ( s__User_Local == p ) then
+        return forPlayer
+    endif
+    return default
+endfunction
+// UIPicture.showPlayer: full size for its owner, scale 0 on every other client.
+call SetUnitScale(picture, UserInterface___LocalReal(p, scale, 0), 0, 0)
+```
+
+Every client creates the same dummy unit (synchronized handle), and only the visual size differs per client. Attached
+effects inherit the dummy's scale, so `AddSpecialEffectTarget(path, picture, "origin")` (the hero model in the
+equipment panel) is also invisible to other players with no extra code.
+
+Rule when working with this camera interface:
+- Hide another player's pieces with the owner's scale through `LocalReal` (0 for non-owners). Keep **one place** that
+  applies the scale (show, hide, rescale) so no direct `SetUnitScale` restores a non-owner's size.
+- Do not rely on `SetUnitVertexColor` alpha 0 for per-player hiding when anything is attached to the piece: an attached
+  effect does not inherit vertex alpha and would be drawn for every client near that position.
+- With local scale, a decoration such as an indicator ring can be an attached effect on its icon instead of a second
+  unit: one unit per indicator, and it hides and scales with the icon.
+- Create units, effects and texttags outside the local branch; only the scale value is local.
+
+Dev Mission until v32m used alpha 0 for non-owners (`HealthBars__Dummy`), with global scale in `Esc_Pon`,
+`Hud_Escala` and `Hud_Ver`; that is why its indicator spheres were separate units. Evidence for the InventorySys
+method: its released script and the attached hero model. Dev Mission's adaptation is a review, not yet a two-client
+LAN check.
+
 ## Billboarded picture dummies away from X 0 (Dev Mission v14e, 02/11/2026)
 
 Observed in Classic 1.27b with a top-down camera (AoA 270, rotation 180). Single-player map test, not multiplayer.
@@ -72,3 +105,30 @@ Observed in Classic 1.27b with a top-down camera (AoA 270, rotation 180). Single
 - **Keep the billboarded type** where it is needed, such as in-game HUD icons under the angled game camera. Give the static model its own unit type; Dev Mission uses `'uids'` beside `'uidb'`.
 - **Scripts:** `Proyect/work/titulo-devmission-20261026/scripts/modelo_plano.py` and `w3u_tienda.py`.
 - **Related limit.** Trackables cannot be destroyed in 1.27b. A second screen with trackables must sit away from the first one's spot, which is what first moved a panel out of X 0.
+
+## 3D models shown to the game camera in a HUD panel (Dev Mission v22l, 23/11/2026)
+
+This applies to a full unit model, such as a hero, shown inside a camera-attached panel under the angled game camera. Examples are the MVP box and the boss presentation.
+
+- **Error to avoid.** Removing `Billboarded` from the model's root and turning the unit with facing alone does not work. The model stays upright in the world, so the 56° game camera sees it from above. In v22l, Leon saw the MVP heroes lying flat, with their heads toward the screen. 1.27b JASS cannot pitch a unit, so facing only turns it about Z.
+- **Method already used in game (boss presentation, v17h, `PresJefe*.mdx`).**
+  - Hang the whole model from one root node.
+  - Give that node a fixed rotation (`KGRT`, one key, in a new global sequence) that maps:
+    - model +Z to screen up, U = (0, 0.829, 0.559);
+    - model +X toward the camera, B = (0, -0.559, 0.829), turned a few degrees toward screen-left for a three-quarter view.
+  - Create the unit with facing 0, so model axes equal world axes.
+  - Make the layers unshaded and unfogged (0x1 | 0x20).
+  - The camera vector comes from the map's own camera setup. Recompute U and B if the angle of attack changes.
+- **Scripts:**
+  - boss: `Proyect/work/titulo-devmission-20261026/scripts/jefe_modelos_v17h.py`, which adds a new helper;
+  - MVP: `mvp_giro_camara.cjs`, which puts the track on the existing root bone `MvpFrente` and checks every vertex against matrix · original in each sequence.
+- **Billboard as an alternative.** A `Billboarded` root also faces the camera, as in v20i–v22k. Its direction depends on the absolute position, and quads drew nothing far from X 0, as in the section above. Prefer the fixed rotation for panels at fixed offsets.
+- **Attachments.** Head or weapon effects attached to the model's points follow the root rotation, because attachment nodes hang under it.
+
+## Overlapping translucent HUD pieces: draw order by real eye distance (Dev Mission v17x, v22n)
+
+1.27b sorts translucent pieces placed with `HealthBars__Place(u, cam, px, py, range)` by their real distance to the eye, not by `range`. The real distance is about range × sqrt(1 + (k·dx)² + (k·dy)²), where k ≈ 7.575e-4 per screen pixel and dx, dy are the offsets from the screen centre.
+
+A piece meant to sit in front of another one further off-centre can end up behind it. In v22m, the streak-card icon, 335 px right of centre at range 398, vanished behind its card background, 165 px right of centre at range 400. The same layout on the left half worked.
+
+To place overlapping pieces, check both halves of the screen and the whole slide path. Leave a margin of several units of real distance, or bring the front piece closer.

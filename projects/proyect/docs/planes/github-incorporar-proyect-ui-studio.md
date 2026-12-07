@@ -25,5 +25,21 @@ confirmados al empezar. Publicación ya autorizada; no se necesita otra aprobaci
 Las rutas absolutas en instrucciones y scripts son contexto de esta PC; documentar
 que otra instalación necesita configurar dependencias/rutas y recrear índices.
 
-Estado inicial: inventario en curso. Evidencia operativa local en
-`work/github-incorporacion-20261023/`; resumen de alcance dentro de WDev.
+Estado final: incorporación publicada y verificada en main mediante commit
+`0f910e669d7590784d6b17753b902c607fe22d74`. Se comprobaron17711archivos copiados
+con SHA256 y con los blobs preparados en Git, sin diferencias ni hallazgos del
+escaneo de credenciales evidentes. El árbol remoto y local coinciden exactamente
+(`b4db8092c112e086ae356462c4db6c998a1198ac`), repositorio aún privado y checkout
+WDev limpio. Las dos raíces se consultaron también por API GitHub.
+
+Destino: projects/proyect y tools/ui-studio. Inventario/exclusiones/guía en
+docs/proyectos-locales*.json y docs/proyectos-locales.md del repositorio. Son
+copias seleccionadas; no hay sincronización automática. Los originales no se
+movieron ni se cambiaron sus fuentes funcionales. Este cierre del plan se guarda
+localmente después de la publicación de la copia preparada anteriormente.
+
+Tres vídeos finales superan la recomendación50MiB de GitHub y generaron avisos,
+pero el servidor los aceptó; ninguno supera100MiB. Runtimes, dependencias,
+cachés, builds y evidencia masiva permanecen fuera según la lista publicada.
+Evidencia operativa: `work/github-incorporacion-20261023/verification.json`,
+push.log y published.json. Sin compilación ni pruebas de juego para esta copia.

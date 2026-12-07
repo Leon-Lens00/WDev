@@ -37,14 +37,16 @@ No afirmar que existe una función, miembro, callback, rawcode o dependencia sin
 - Entorno CachyOS, Wine, Forge, wc3ctl y comandos: [entorno-local.md](references/entorno-local.md).
 - Buscar símbolos y explorar referencias JASS/vJASS desde Claude Code (MCP `codegraph`, ver `.mcp.json` en la raíz): [jass-explore.md](references/jass-explore.md); CodeGraph original con extractor local y cobertura estática parcial.
 - APIs, parche y rawcodes: [compatibility-127b.md](references/compatibility-127b.md).
-- Datos de objeto (w3u…): tipo de campo según metadata (`usca`/`ussc` real), radio del círculo de selección 36 × `ussc`, altura de unidades inmóviles: [object-data-127b.md](references/object-data-127b.md). Leer antes de escribir objetos desde un builder.
+- Datos de objeto (w3u…): tipo de campo según metadata (`usca`/`ussc` real), radio del círculo de selección 36 × `ussc`, al escalar una unidad subir `ussc` en la misma proporción (Leon), altura de unidades inmóviles: [object-data-127b.md](references/object-data-127b.md). Leer antes de escribir objetos desde un builder.
 - Multijugador, handles, grupos y waits: [multiplayer-and-handles.md](references/multiplayer-and-handles.md).
 - vJASS avanzado: [vjass-advanced.md](references/vjass-advanced.md).
 - Bibliotecas e inicialización: [libraries-and-initialization.md](references/libraries-and-initialization.md).
 - Fallos frecuentes: [ai-failure-patterns.md](references/ai-failure-patterns.md).
 - Misiles: [missile-systems.md](references/missile-systems.md) y el perfil `library-*.md` de la versión exacta. Para diseñar habilidades con los ejemplos descargados de BPower, usar [crear-misiles-warcraft3-127b](../crear-misiles-warcraft3-127b/SKILL.md).
 - Recuperación WTG/WCT/JASS y empaquetado: [map-analysis-toolchain.md](references/map-analysis-toolchain.md).
-- Interfaces clásicas de cámara, dummies e inventario: [library-inventorysys-141.md](references/library-inventorysys-141.md); técnicas observadas, no certificación multijugador. Incluye por qué una pieza de imagen con billboard desaparece lejos de X 0 y el cuadro plano que lo resuelve.
+- Interfaces clásicas de cámara, dummies e inventario: [library-inventorysys-141.md](references/library-inventorysys-141.md); técnicas observadas, no certificación multijugador. Incluye por qué una pieza de imagen con billboard desaparece lejos de X 0 y el cuadro plano que lo resuelve, y cómo orientar un modelo 3D (héroe, jefe) hacia la cámara de juego con un giro fijo en la raíz: quitar el billboard y girar la unidad no basta. Ocultar las piezas de un jugador a los demás con escala local (`LocalReal`), no con alfa: los efectos pegados heredan la escala, no el alfa.
+- Precarga de recursos y registros de prueba con `Preload`/`PreloadGenEnd`: [preload-127b.md](references/preload-127b.md); precargar usando cada recurso una vez (efecto, unidad, habilidad) y no con `Preload`, que sólo llena la caché del disco; cómo calentar sonidos (en partida, por ruta y no por etiqueta), qué no precargar (`TitleDummy*.mdl`, texturas de piezas), dónde cae el archivo (`CustomMapData`) y el tirón al escribirlo. Consultar antes de añadir precarga o registros a un mapa.
+- Cliffs propios con doodads (ocultar el cliff nativo, redibujar por bloques, kit de 3 piezas, desaparición por origen fuera de vista): [cliffs-por-doodads-127b.md](references/cliffs-por-doodads-127b.md); método aceptado en el juego sobre Swamped Temple con bloques 4×4.
 - Texto flotante, párrafos y conversaciones: [texttags-dialogos-127b.md](references/texttags-dialogos-127b.md); límites observados en 29 casos de Classic 1.27b, diferencia entre tamaño GUI/nativo, ajuste de renglones y composición reutilizable. Consultar al diseñar o depurar diálogos con texttags.
 - Matrices de validación: [testing-matrices.md](references/testing-matrices.md).
 - Procedencia y fuentes: [sources.md](references/sources.md).
@@ -55,6 +57,8 @@ No afirmar que existe una función, miembro, callback, rawcode o dependencia sin
 - El script del mapa es JASS. Lua de configuración de NewGen/YDWE o de herramientas externas no convierte el mapa en un objetivo Lua ni está prohibido por esta restricción.
 - Usar rawcodes como `'hfoo'` y comprobar cada objeto; no inventar IDs.
 - En `GetLocalPlayer`, demostrar que todas las escrituras y sus efectos posteriores son exclusivamente visuales. No asignar/destruir handles de juego, alterar estado sincronizado o consumir RNG sincronizado sólo en un cliente.
+- Un hilo de JASS se corta sin aviso al pasar ~300.000 operaciones; con ramas `GetLocalPlayer` el corte cae distinto en cada cliente y desincroniza. No recorrer todos los jugadores con trabajo pesado en un solo hilo: un hilo por jugador (`TriggerEvaluate`/`ExecuteFunc`) ([multiplayer-and-handles.md](references/multiplayer-and-handles.md)).
+- No pasar de ~90 ramas `elseif` en una función: 133 cerraron 1.27b antes de la pantalla de carga y pJASS no lo detecta. Repartir en funciones ([ai-failure-patterns.md](references/ai-failure-patterns.md)).
 - Mantener un propietario autorizado de `SetUnitUserData` al usar UnitIndexer.
 - Registrar versión, procedencia, dependencias, ciclo de vida y compilador de cada biblioteca. No mezclar forks ni trasladar PASS entre versiones.
 - Preservar el comportamiento público al auditar código heredado. Separar las correcciones demostradas de cambios experimentales.

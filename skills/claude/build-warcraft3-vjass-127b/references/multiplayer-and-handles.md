@@ -70,3 +70,31 @@ Measure or estimate the hot path before optimizing. Prioritize:
 
 Do not reduce clarity for a cold path without evidence.
 
+
+## Límite de operaciones por hilo (comprobado en Dev Mission, LAN de 6, 04/12/2026)
+
+- Cada hilo de JASS tiene un presupuesto de unas **300.000 operaciones** de la máquina virtual (asignaciones,
+  comparaciones, lecturas de array, llamadas…; una nativa cuenta poco aunque el motor trabaje mucho). Al pasarlo,
+  el hilo **se corta sin aviso**: no se ejecuta el resto ni lo que iba a hacer quien lo llamó.
+- No depende del tiempo ni de cuántas veces se llama una función a la vez: el contador vuelve a cero en cada hilo
+  nuevo (temporizador que vence, evento, `ExecuteFunc`, `TriggerEvaluate`, `TriggerExecute`) o tras una espera.
+- **Con `GetLocalPlayer` el corte es un desync**: las ramas locales gastan distinto en cada cliente y el hilo se
+  corta en puntos distintos, así que el estado sincronizado se separa. Sin ramas locales el corte es igual en todos
+  (no desincroniza, pero deja el trabajo a medias).
+- Síntomas vistos: con 6 jugadores la entrada al mapa no montaba el diálogo (sexto jugador sin héroe) y luego
+  `desync detected` al empezar la wave. El HUD hacía cada 0,01 s, en un solo hilo, ~20 funciones por jugador para
+  los 12 jugadores; con 2-4 jugadores cabía.
+- Regla: **no recorrer todos los jugadores con trabajo pesado en un solo hilo**, sobre todo si se repite o tiene
+  ramas locales. Lanzar un hilo por jugador: `set G_P = p` + `TriggerEvaluate(trg)` (condición que lee `G_P` al
+  empezar y devuelve false) en ticks frecuentes, o `ExecuteFunc` en momentos puntuales. Para una función con
+  parámetros que se llama en bucles, envolverla: la original pasa a `F__0`, `F__T` (sin parámetros) lee los
+  argumentos de globales y llama a `F__0`, y `F` guarda los argumentos y hace `ExecuteFunc("F__T")`. Copiar los
+  argumentos al empezar el hilo; no usar respuestas de evento (`GetTriggerUnit`…) ni esperas dentro.
+- Diagnóstico en LAN: contar hilos empezados y acabados (`Ini[p]`/`Fin[p]`) y volcarlos con `Preload`; si
+  empezados > acabados, ese hilo se cortó. Una traza por segundo (unidades por dueño con posición/vida/maná, id
+  del siguiente handle y un `GetRandomInt`) comparada entre clientes localiza qué se separa primero.
+- Auditoría práctica: listar los puntos de entrada de hilo (`TimerStart … function`, `TriggerAddAction`,
+  `Condition(function …)`, `ExecuteFunc`) y estimar el código alcanzable por llamada multiplicando por los límites
+  de los bucles. Revisar a mano los que recorren jugadores o instancias (técnicas activas, misiles, cartas) y
+  envolver lo caro de cada iteración. Una lista de misiles ya repartida por lotes (`TriggerEvaluate` cada N) no
+  necesita más. Los eventos (muerte, daño, chat) ya abren su propio hilo.

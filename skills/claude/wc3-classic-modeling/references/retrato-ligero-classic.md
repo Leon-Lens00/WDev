@@ -96,6 +96,19 @@ Medido: de RMS 1,32 y máximo 19,7 a RMS 0,22 y máximo 2,76, con 95 vértices h
 1 y 4: el ajuste era bueno y aun así se veía roto. Si el dibujo del archivo coincide con el
 nativo y el juego no, revisar `flags` antes de tocar el ajuste.
 
+## Retratos sin habla y con efectos (Ivan y Fénix, v28l, 30/11/2026)
+
+`Proyect/work/titulo-devmission-20261026/scripts/retrato_v28l.cjs`, sobre el método de Cairne:
+
+- **Encuadre** `[zoom, tx, ty]` en el plano del marco: multiplica la escala de perspectiva por zoom y desplaza la
+  vista; se aplica igual al objetivo y a las pistas de la cadena, y la pared se mide después.
+- **Quitar partículas, cintas, luces, enganches y eventos** antes del ajuste: la llama del fénix saldría del marco.
+- **Conservar las animaciones de geoset** reindexadas tras quitar el fondo: en Kael abren la boca y parpadean.
+- **Habla creada** cuando el retrato sólo trae `Portrait`: copiar todas sus pistas a un intervalo nuevo y componer en la
+  cabeza una rotación sobre el eje horizontal de la cámara, llevado al espacio del padre (`q' = q_nod · q`).
+- Resultado: Ivan RMS 0,15, máx. 2,57, 97 KB; Fénix RMS 0,18, máx. 1,01, 22 KB; 0 vértices fuera de la pared cada
+  10 ms en el archivo final. Sin jugar.
+
 ## Comprobaciones
 
 - Medir la pared en todos los fotogramas sobre el archivo final. Mirar unos pocos

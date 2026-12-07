@@ -1,0 +1,391 @@
+{
+ "format": "wc3-dialogue-studio",
+ "version": 1,
+ "name": "Historia del viaje de 13 (v33m, juego 3)",
+ "target": "1.27b",
+ "viewport": "gameplay",
+ "calibration": {
+  "version": 1,
+  "planeWidth": 91.5,
+  "planeHeight": 64.7,
+  "planeTop": 12.8,
+  "depth": 400,
+  "frustumWidth": 0.81,
+  "centerY": -0.49,
+  "source": "verified-10 / 1920x1080; one camera position"
+ },
+ "background": "terrain",
+ "lettersPerSecond": 30,
+ "punctuationPause": true,
+ "layout": {
+  "width": 68,
+  "bottom": 3,
+  "font": 2.45,
+  "color": "#e78691",
+  "leftColor": "#81c8e2"
+ },
+ "portraits": {
+  "left": {
+   "model": "paladin",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "CAIRNE",
+   "image": "reference-x"
+  },
+  "right": {
+   "model": "tauren",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "TAUREN",
+   "image": "reference-alia"
+  }
+ },
+ "messages": [
+  {
+   "id": "message-1",
+   "speaker": "right",
+   "text": "¿Y esto? Muros, torres, polvorines, tanques... Parece el patio de juegos de un general con demasiado presupuesto.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-2",
+   "speaker": "left",
+   "text": "Es mi base. Los Militares la levantamos al cruzar la grieta para cazar a EVO desde Azeroth.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-3",
+   "speaker": "left",
+   "text": "Para llegar a la torre necesitamos tus tanques, soldado. Y aquí hay demasiado silencio para un cuartel.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-4",
+   "speaker": "left",
+   "text": "Lo sé. Ni un centinela en la torre ni una voz en la radio. Algo pasó en el comedor: EVO coló raciones de natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-5",
+   "speaker": "right",
+   "text": "Ahí vienen tus compañeros, arrastrando los pies. Sus almas ya se fueron; lo que queda es un títere.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-6",
+   "speaker": "right",
+   "text": "¿Soldados zombis? Al menos ya no piden que les saluden.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-7",
+   "speaker": "left",
+   "text": "No lo hagáis por mí: hacedlo por ellos. Necrófagos, abominaciones, gárgolas... Conozco cada pasillo de esta base.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-8",
+   "speaker": "right",
+   "text": "¿Y el campo de fuera? Desde la muralla se oye algo... ¿graznar? Ese sonido lo conozco.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-9",
+   "speaker": "left",
+   "text": "Viene por el oeste y viene a por esta base. Primero la limpiamos; luego salimos a recibirlo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-10",
+   "speaker": "left",
+   "text": "Estos soldados rodean y flanquean, y sus jefes lanzan a los suyos por encima de los muros. Cada caído deja su muestra.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-11",
+   "speaker": "right",
+   "text": "Muestras de natilla militar. Seguro que sabe a ración de campaña.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-12",
+   "speaker": "right",
+   "text": "Dejadme a los que no quieren irse. Una banshee es sólo un alma con mala educación.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-13",
+   "speaker": "left",
+   "text": "Sector por sector: yo marco, vosotros limpiáis. Cuando acabemos, los tanques vuelven a ser nuestros.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-14",
+   "speaker": "left",
+   "text": "Y nada de probar esa ración, joven. ¡A formar! ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-15",
+   "speaker": "right",
+   "text": "¡Pingüinos! Cientos de pingüinos con casco, hachas y cohetes cruzando el campo. ¿Desde cuándo van a la guerra?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-16",
+   "speaker": "left",
+   "text": "Desde que probaron la natilla. Vienen de la Base Helada, mi casa. Eran mis vecinos... y ahora marchan como un ejército.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-17",
+   "speaker": "right",
+   "text": "EVO les vendió su receta para el frío. Van armados hasta el pico.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-18",
+   "speaker": "right",
+   "text": "¿Y por qué guiñan el ojo y tiran besos a todo lo que se mueve? Hasta a mí me silbaron.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-19",
+   "speaker": "left",
+   "text": "Evo se les subió a la cabeza: coquetean con su presa antes de picotearla. Aunque siempre fueron un poco así.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-20",
+   "speaker": "left",
+   "text": "¿Y quién los manda, Yetix? Marchan con demasiado orden.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-21",
+   "speaker": "left",
+   "text": "Ése es el problema, anciano. Los mando... yo. O algo con mi cara: EVO hizo una copia mía con natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-22",
+   "speaker": "right",
+   "text": "¿Dos Yetix? Uno ya ocupa medio campo. Dime a cuál muerdo cuando lleguemos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-23",
+   "speaker": "left",
+   "text": "Al feo. Le prometieron que la natilla haría eternos a mis pingüinos y que el calor nunca los derretiría. Mintieron.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-24",
+   "speaker": "right",
+   "text": "Y ahora quiere los tanques de mi base para cruzar la grieta con su ejército. Eso no va a pasar.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-25",
+   "speaker": "right",
+   "text": "Pingüinos en tanques... Eso ya no es una guerra, es un desfile.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-26",
+   "speaker": "left",
+   "text": "Un desfile sobre hielo. Mi fuego lo deshará, Yetix... si me das permiso.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-27",
+   "speaker": "left",
+   "text": "Derrite lo que haga falta. Ya lo volveré a congelar cuando salvemos el mundo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-28",
+   "speaker": "left",
+   "text": "Y nada de adoptar un pingüino de mascota. Con los tanques llegaremos a la torre. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-29",
+   "speaker": "right",
+   "text": "Volvemos a la ciudad, anciano. Y la torre ya no está en obras: llega hasta las nubes.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-30",
+   "speaker": "left",
+   "text": "Es la sede de EVO en Azeroth y la antena de Typhon. Cada piso es un mundo que Evo ha copiado.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-31",
+   "speaker": "right",
+   "text": "Cinco tramos, según los registros: el pueblo, el bosque, el hielo, el laberinto y el santuario de la cima.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-32",
+   "speaker": "right",
+   "text": "¿Cinco pisos sin ascensor? Voy a llegar arriba sin piernas.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-33",
+   "speaker": "left",
+   "text": "Fijaos en las caras de los guardianes. Evo copió a los de los carteles, la tele y los memes de la ciudad.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-34",
+   "speaker": "right",
+   "text": "Copias sin alma. Natilla con forma de persona famosa. Ni siquiera saben a quién imitan.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-35",
+   "speaker": "right",
+   "text": "¿Voy a pelear contra los de la tele? Mi madre no se lo va a creer.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-36",
+   "speaker": "left",
+   "text": "No luches contra la cara, joven, sino contra lo que lleva dentro. Detrás de cada copia está Evo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-37",
+   "speaker": "right",
+   "text": "Hay un piso de hielo. Por fin. Ése me lo pido.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-38",
+   "speaker": "left",
+   "text": "Y uno de bosque. Ése es mío. A los demás los cazo en el laberinto.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-39",
+   "speaker": "right",
+   "text": "En la cima, el santuario. Allí duerme la mascota de EVO: un cuy que bebió la natilla más pura de todas.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-40",
+   "speaker": "right",
+   "text": "¿Un cuy? ¿Un cuy mágico? Anciano, si ése es el jefe final, quiero hablar con el guionista.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-41",
+   "speaker": "right",
+   "text": "Cada piso que limpiemos abre la puerta del siguiente. Si la antena cae, Typhon se queda sin voz en Azeroth.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-42",
+   "speaker": "left",
+   "text": "Todos juntos, como desde el pantano. ¡Que los ancestros nos guíen hasta la cima!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-43",
+   "speaker": "right",
+   "text": "¡La antena se apagó! Se acabó el zumbido. ¿Ganamos? ¿Ya puedo volver a comer postre?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-44",
+   "speaker": "left",
+   "text": "Cortamos la señal, joven. Mirad las muestras: nagas, peruanos, humanos, demonios, elfos, bestias, muertos y pingüinos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-45",
+   "speaker": "right",
+   "text": "Kael'thas descansa. Y mi pueblo, por fin, puede volver a mirar al sol.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-46",
+   "speaker": "left",
+   "text": "Y mis pingüinos ya no coquetean con nadie. Bueno... casi nadie.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-47",
+   "speaker": "left",
+   "text": "Pero al caer la torre, algo al otro lado de la grieta gritó. Typhon ya sabe que existimos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-48",
+   "speaker": "right",
+   "text": "Lo sentí al segar al cuy. Antes de irse, su alma dijo otro nombre: Pazuzu. Los gemelos vienen juntos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-49",
+   "speaker": "left",
+   "text": "EVO sólo era el mensajero, y la torre su altavoz. La fuente está en Tubbyland, en la vieja fábrica de natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-50",
+   "speaker": "right",
+   "text": "O sea, que tumbamos la tienda... y la tienda era una sucursal.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-51",
+   "speaker": "left",
+   "text": "Una sucursal con muchas sorpresas. Admito que fue una gira entretenida.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-52",
+   "speaker": "right",
+   "text": "Y la próxima cacería será al otro lado de la grieta. No pienso perdérmela.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-53",
+   "speaker": "left",
+   "text": "Con estas muestras haremos la primera cura. Pero mientras la grieta siga abierta, no basta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-54",
+   "speaker": "left",
+   "text": "Hay que cruzar la grieta y llegar a la fábrica. Los Militares pondremos los tanques.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-55",
+   "speaker": "left",
+   "text": "Esto no ha sido el final, amigos: apenas es el comienzo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-56",
+   "speaker": "right",
+   "text": "Entonces me llevo provisiones. Hoy Azeroth respira; mañana, Tubbyland.",
+   "presentation": "wide"
+  }
+ ],
+ "transition": {
+  "lineOpen": 150,
+  "unfold": 200,
+  "acquire": 300,
+  "loss": 300,
+  "fold": 150,
+  "lineClose": 150
+ }
+}
