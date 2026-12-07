@@ -80,7 +80,20 @@ Collision usually dominates movement cost. Estimate:
 active missiles * ticks per second * enumeration cost
 ```
 
-Specify unit, destructable, terrain, boundary, and missile collision separately. For piercing missiles, track already-hit units with an index/table/group whose cleanup and index-reuse behavior are proven.
+Specify unit, destructable, terrain, boundary, and missile collision separately.
+
+**Boundary checks use the script's playable rect, which can be stale.** `bj_mapInitialPlayableArea` is built by
+`InitBlizzard` from the `SetCameraBounds` call in the config part of `main`. It is not read from `war3map.w3i`. If the
+terrain is enlarged and `war3map.j` is patched rather than regenerated, the rect keeps the old size.
+
+Seen in Dev Mission, v22y–v23e (Validated by reading; the fix is not yet played):
+- a new arena lay entirely outside that rect, and every `inside map` test returned false there, with no error;
+- charges did not move, bouncing rocks did not bounce, a barrage spawned nothing, and wave missiles were killed.
+
+Before trusting a boundary test after any terrain change:
+- compare the rect with the w3i playable area: camera bounds and complements give the tiles;
+- list every use of `bj_mapInitialPlayableArea`;
+- fix the rect at the end of `main`. Do this after library initialisers when a recycler parks dummies at its corner. For piercing missiles, track already-hit units with an index/table/group whose cleanup and index-reuse behavior are proven.
 
 ## Comparison dimensions
 

@@ -1,0 +1,475 @@
+{
+ "format": "wc3-dialogue-studio",
+ "version": 1,
+ "name": "Historia del viaje de 13 (v33m, juego 2)",
+ "target": "1.27b",
+ "viewport": "gameplay",
+ "calibration": {
+  "version": 1,
+  "planeWidth": 91.5,
+  "planeHeight": 64.7,
+  "planeTop": 12.8,
+  "depth": 400,
+  "frustumWidth": 0.81,
+  "centerY": -0.49,
+  "source": "verified-10 / 1920x1080; one camera position"
+ },
+ "background": "terrain",
+ "lettersPerSecond": 30,
+ "punctuationPause": true,
+ "layout": {
+  "width": 68,
+  "bottom": 3,
+  "font": 2.45,
+  "color": "#e78691",
+  "leftColor": "#81c8e2"
+ },
+ "portraits": {
+  "left": {
+   "model": "paladin",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "CAIRNE",
+   "image": "reference-x"
+  },
+  "right": {
+   "model": "tauren",
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "name": "TAUREN",
+   "image": "reference-alia"
+  }
+ },
+ "messages": [
+  {
+   "id": "message-1",
+   "speaker": "right",
+   "text": "¿Anciano? ¿Seguimos vivos? El barco de los elfos se hundió más rápido que mi cena de anoche.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-2",
+   "speaker": "left",
+   "text": "Estamos en la costa. Algo enorme tiró del casco desde abajo. Los del agua también han probado la natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-3",
+   "speaker": "right",
+   "text": "¡Arena, sol y treinta grados! Me estoy derritiendo. ¿Quién eligió este destino?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-4",
+   "speaker": "left",
+   "text": "El mar, Yetix. Murlocs, makruras, nagas y tortugas. EVO tiró al agua sus barriles sobrantes y la marea hizo el resto.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-5",
+   "speaker": "right",
+   "text": "¿Natilla con agua salada? Eso no hay quien se lo coma.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-6",
+   "speaker": "left",
+   "text": "Se la comieron los peces, y los murlocs a los peces. Ahora salen del agua con Evo dentro y marchan como un ejército.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-7",
+   "speaker": "right",
+   "text": "¡Eh! Ese trasto que humea en la playa es un transporte de los Militares. Mi gente cruzó la grieta persiguiendo a EVO.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-8",
+   "speaker": "right",
+   "text": "Entonces son de los nuestros. ¿Y ese cielo raro sobre el mar? ¿Va a llover natilla?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-9",
+   "speaker": "right",
+   "text": "Tormentas de radiación. Pero éstas huelen a Typhon, el gemelo de la tormenta. Alguien las está llamando.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-10",
+   "speaker": "right",
+   "text": "¿Una tormenta? Por fin algo fresco. ¿Trae granizo?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-11",
+   "speaker": "right",
+   "text": "Trae problemas. El transporte llevaba munición, medicinas y un mapa: la torre en rojo y una ruta por los Baldíos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-12",
+   "speaker": "left",
+   "text": "Entonces el plan es sencillo: los del mar caen, el transporte vuela y yo me llevo el mérito.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-13",
+   "speaker": "right",
+   "text": "Y yo me llevo la sombra de esa palmera.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-14",
+   "speaker": "left",
+   "text": "Salen del agua por tandas y sus jefes surgen de las olas. Lejos de la orilla. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-15",
+   "speaker": "right",
+   "text": "¡Los Baldíos, anciano! Tierra roja, polvo y viento. Casi huele a casa.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-16",
+   "speaker": "left",
+   "text": "Mulgore está tras esas colinas, joven. Por eso me duele ver lo que ha llegado hasta aquí.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-17",
+   "speaker": "right",
+   "text": "Una arena de combate. Gradas, sangre seca y gritos... Me gusta este sitio.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-18",
+   "speaker": "left",
+   "text": "Es la arena de Grom. Aquí los guerreros de los Baldíos se ganaban su nombre. Ahora se lo gana la natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-19",
+   "speaker": "right",
+   "text": "El mapa del transporte lo dice: EVO la vende aquí como «fuerza de campeón». Un trago antes de cada combate.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-20",
+   "speaker": "right",
+   "text": "¿Una bebida que te hace campeón? Ni yo me la tomaría... bueno, una vez.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-21",
+   "speaker": "left",
+   "text": "Centauros, razormane, harpías y ogros Stonemaul se la bebieron. Ninguno ha perdido desde entonces.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-22",
+   "speaker": "right",
+   "text": "Porque Evo aprende en cada pelea. Esta arena es su escuela, y nosotros somos el examen final.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-23",
+   "speaker": "right",
+   "text": "Entonces que suenen los tambores. Yo nunca pierdo una cacería en casa ajena.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-24",
+   "speaker": "left",
+   "text": "El cielo también está tomado: un wyrm de tormenta vuela sobre la arena. Huele a lo mismo que la costa.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-25",
+   "speaker": "right",
+   "text": "¿Y el premio del campeón? Dime que hay comida.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-26",
+   "speaker": "left",
+   "text": "Hay muestras para la cura, y respuestas: la natilla de aquí llega en barriles con sello pandaren.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-27",
+   "speaker": "right",
+   "text": "¿Pandaren? ¿Los de la cerveza? Ese viaje sí me gusta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-28",
+   "speaker": "left",
+   "text": "Antes gana tu nombre en esta arena, joven. ¡Por los ancestros de los Baldíos, adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-29",
+   "speaker": "right",
+   "text": "¡Pandaren! Barriles por todas partes y olor a cerveza de arroz. Anciano, creo que he muerto y esto es el paraíso.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-30",
+   "speaker": "left",
+   "text": "Mira mejor, joven. En la mitad de esos barriles hay natilla. Los maestros cerveceros la mezclaron en su brebaje.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-31",
+   "speaker": "right",
+   "text": "¿Natilla con cerveza? Eso... no suena tan mal. Bueno, sí: suena a Evo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-32",
+   "speaker": "left",
+   "text": "Y hay algo peor tras los muros. El santuario de este valle guardaba almas viejas. Ya no las guarda.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-33",
+   "speaker": "right",
+   "text": "Lo siento desde aquí: muertos, demonios y draeneis caídos. Alguien rompió el sello del santuario.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-34",
+   "speaker": "left",
+   "text": "Lo rompieron los pandaren, borrachos de Evo. Primero los calmamos a ellos; luego entramos al santuario.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-35",
+   "speaker": "right",
+   "text": "Pandas, hidras, furbolgs y un dragón de bronce. Esto es un zoológico con malas pulgas.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-36",
+   "speaker": "left",
+   "text": "Dentro mandan una sombra de Sylvanas y un eco de Kel'Thuzad. Las almas de allí me pertenecen.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-37",
+   "speaker": "right",
+   "text": "¿Y el señor del foso? He visto su silueta. Es más grande que el comedor de la ciudad.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-38",
+   "speaker": "left",
+   "text": "Más grande, más viejo y más hambriento. Pero las almas grandes caen igual: sólo hacen más ruido.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-39",
+   "speaker": "right",
+   "text": "Muertos que se levantan, demonios infectados... Evo ya no distingue entre vivos y muertos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-40",
+   "speaker": "left",
+   "text": "Por eso cada muestra de este valle vale doble. Primero el valle pandaren y después, el santuario.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-41",
+   "speaker": "right",
+   "text": "Prometo no probar la cerveza. Al menos hasta que acabemos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-42",
+   "speaker": "left",
+   "text": "Ni después, joven. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-43",
+   "speaker": "right",
+   "text": "Este bosque esconde algo. Huele a hierro, a humo... y a natilla recién hecha.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-44",
+   "speaker": "right",
+   "text": "¿Recién hecha? ¿Hay una cocina por aquí?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-45",
+   "speaker": "left",
+   "text": "Hay un laboratorio. Los registros del santuario nos traen aquí: un taller de EVO oculto bajo los árboles.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-46",
+   "speaker": "left",
+   "text": "Aquí probaban la natilla en las criaturas del bosque antes de enviarla al resto de Azeroth.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-47",
+   "speaker": "right",
+   "text": "Furbolgs, sátiros, arañas, treants venenosos... Una colección entera de sujetos de prueba. Qué falta de ética.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-48",
+   "speaker": "right",
+   "text": "¿Sátiros? ¿Los que roban almas? Shinigami, eso es competencia desleal.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-49",
+   "speaker": "left",
+   "text": "Desleal y mal hecha. Roban almas sin papeles. Yo me encargo de devolverlas a su sitio.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-50",
+   "speaker": "right",
+   "text": "Y en lo alto de la colina duerme un dragón verde. Huele a sueños... y a fiebre.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-51",
+   "speaker": "left",
+   "text": "Los dragones verdes guardan el Sueño Esmeralda. Si Evo entró en sus sueños, nos dirá adónde va la natilla.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-52",
+   "speaker": "right",
+   "text": "O nos quemará a todos mientras sueña. Lo vigilaré desde el aire.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-53",
+   "speaker": "left",
+   "text": "En el laboratorio habrá registros: rutas, clientes, envíos. Quiero cada papel antes de que lo quemen.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-54",
+   "speaker": "right",
+   "text": "Yo quiero la nevera del laboratorio. Para estudiarla, claro.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-55",
+   "speaker": "right",
+   "text": "Los registros, el dragón y el laboratorio. Por ese orden. Que empiece la clase.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-56",
+   "speaker": "left",
+   "text": "Que ningún sujeto de prueba quede suelto. ¡Adelante!",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-57",
+   "speaker": "right",
+   "text": "¿Dónde estamos? El cielo es verde, el suelo flota y nada huele a comida.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-58",
+   "speaker": "left",
+   "text": "En Terrallende, joven. Los registros del laboratorio mandaban la natilla por un portal hasta este altar.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-59",
+   "speaker": "right",
+   "text": "Y lo custodian elfos de sangre, mi pueblo. EVO les prometió el poder del altar a cambio de vigilarlo.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-60",
+   "speaker": "left",
+   "text": "Y demonios viles, orcos viles y nagas. Todos sirven a quien manda aquí.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-61",
+   "speaker": "right",
+   "text": "Kael'thas, mi príncipe, e Illidan. Si Evo los tiene, ya no son quienes eran. Me toca a mí devolverles la luz.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-62",
+   "speaker": "right",
+   "text": "¿Y para qué quieren un altar en un mundo roto? ¿Para rezarle a la natilla?",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-63",
+   "speaker": "left",
+   "text": "Para escuchar. Mirad cómo late: este altar no crea el poder, lo recibe. Algo al otro lado de la grieta lo alimenta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-64",
+   "speaker": "right",
+   "text": "Lo oigo en las almas de este sitio. Todas repiten un nombre: Typhon, el gemelo de la tormenta.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-65",
+   "speaker": "left",
+   "text": "El de las tormentas de la costa. Y donde va Typhon va Pazuzu. EVO sólo es su mensajero.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-66",
+   "speaker": "right",
+   "text": "Y el altar no es el final de la línea. Desde aquí la señal viaja a Azeroth... hasta la torre de la ciudad.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-67",
+   "speaker": "left",
+   "text": "Así que la torre de mis visiones es su antena. Mientras siga en pie, Typhon puede alimentar a Evo desde lejos.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-68",
+   "speaker": "right",
+   "text": "Entonces tumbamos el altar y luego la torre. Como quien recoge la mesa después de cenar.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-69",
+   "speaker": "left",
+   "text": "Sus magos de sangre roban hechizos. Si alguien cae, yo lo levanto: para eso renazco.",
+   "presentation": "wide"
+  },
+  {
+   "id": "message-70",
+   "speaker": "right",
+   "text": "Por mi pueblo y por todos los que cayeron desde el pantano. ¡Adelante!",
+   "presentation": "wide"
+  }
+ ],
+ "transition": {
+  "lineOpen": 150,
+  "unfold": 200,
+  "acquire": 300,
+  "loss": 300,
+  "fold": 150,
+  "lineClose": 150
+ }
+}

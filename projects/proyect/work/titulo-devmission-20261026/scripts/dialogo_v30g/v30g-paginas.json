@@ -1,0 +1,1352 @@
+{
+ "1": [
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 1,
+   "der": 6,
+   "voz": "war3mapImported\\LobSlec.mp3",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 2,
+   "lado": "left",
+   "izq": 2,
+   "der": 0,
+   "voz": "Units\\Human\\Kael\\KaelWhat1.wav",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 7,
+   "lado": "right",
+   "izq": 2,
+   "der": 7,
+   "voz": "war3mapImported\\YetixUp01.mp3",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 7,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 4,
+   "lado": "right",
+   "izq": 1,
+   "der": 4,
+   "voz": "Units\\Human\\Kael\\KaelWhat3.wav",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 4,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWhat3.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 4,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 8,
+   "lado": "left",
+   "izq": 8,
+   "der": 0,
+   "voz": "Units\\Undead\\Banshee\\BansheeWhat1.wav",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 8,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 4,
+   "lado": "right",
+   "izq": 1,
+   "der": 4,
+   "voz": "",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 4,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 5,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWhat3.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 5,
+   "der": 2,
+   "voz": "Units\\Human\\Kael\\KaelWhat1.wav",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 3,
+   "lado": "right",
+   "izq": 5,
+   "der": 3,
+   "voz": "Units\\Human\\Phoenix\\PhoenixWhat1.wav",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 3,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWarcry1.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 3,
+   "lado": "right",
+   "izq": 1,
+   "der": 3,
+   "voz": "Units\\Human\\Phoenix\\PhoenixWhat1.wav",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 3,
+   "lado": "right",
+   "izq": 1,
+   "der": 3,
+   "voz": "",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 8,
+   "lado": "left",
+   "izq": 8,
+   "der": 3,
+   "voz": "Units\\Undead\\Banshee\\BansheeWhat1.wav",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 3,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 4,
+   "lado": "right",
+   "izq": 1,
+   "der": 4,
+   "voz": "Units\\Human\\Kael\\KaelWhat3.wav",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 3,
+   "lado": "right",
+   "izq": 1,
+   "der": 3,
+   "voz": "",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 8,
+   "lado": "left",
+   "izq": 8,
+   "der": 0,
+   "voz": "",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 3,
+   "lado": "right",
+   "izq": 8,
+   "der": 3,
+   "voz": "",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 3,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  }
+ ],
+ "2": [
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 5,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWhat3.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 8,
+   "lado": "right",
+   "izq": 5,
+   "der": 8,
+   "voz": "Units\\Undead\\Banshee\\BansheeWhat1.wav",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 7,
+   "lado": "right",
+   "izq": 5,
+   "der": 7,
+   "voz": "war3mapImported\\YetixUp01.mp3",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 7,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 7,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 8,
+   "lado": "right",
+   "izq": 1,
+   "der": 8,
+   "voz": "",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 8,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 8,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 7,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 7,
+   "lado": "left",
+   "izq": 7,
+   "der": 0,
+   "voz": "war3mapImported\\YetixUp01.mp3",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 5,
+   "lado": "right",
+   "izq": 7,
+   "der": 5,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWhat3.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 7,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 7,
+   "lado": "left",
+   "izq": 7,
+   "der": 0,
+   "voz": "",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 7,
+   "lado": "left",
+   "izq": 7,
+   "der": 0,
+   "voz": "",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 7,
+   "der": 6,
+   "voz": "war3mapImported\\LobSlec.mp3",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 7,
+   "lado": "left",
+   "izq": 7,
+   "der": 6,
+   "voz": "",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 5,
+   "lado": "right",
+   "izq": 7,
+   "der": 5,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 7,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 3,
+   "lado": "left",
+   "izq": 3,
+   "der": 0,
+   "voz": "Units\\Human\\Phoenix\\PhoenixWhat1.wav",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 7,
+   "lado": "left",
+   "izq": 7,
+   "der": 0,
+   "voz": "",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 7,
+   "lado": "right",
+   "izq": 1,
+   "der": 7,
+   "voz": "war3mapImported\\YetixUp01.mp3",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 2,
+   "lado": "left",
+   "izq": 2,
+   "der": 7,
+   "voz": "Units\\Human\\Kael\\KaelWhat1.wav",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 2,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 4,
+   "lado": "right",
+   "izq": 1,
+   "der": 4,
+   "voz": "Units\\Human\\Kael\\KaelWhat3.wav",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 4,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWhat3.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 7,
+   "lado": "right",
+   "izq": 5,
+   "der": 7,
+   "voz": "",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 7,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 4,
+   "lado": "right",
+   "izq": 5,
+   "der": 4,
+   "voz": "",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 4,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  }
+ ],
+ "3": [
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 1,
+   "der": 6,
+   "voz": "war3mapImported\\LobSlec.mp3",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 8,
+   "lado": "left",
+   "izq": 8,
+   "der": 0,
+   "voz": "Units\\Undead\\Banshee\\BansheeWhat1.wav",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 4,
+   "lado": "left",
+   "izq": 4,
+   "der": 0,
+   "voz": "Units\\Human\\Kael\\KaelWhat3.wav",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 4,
+   "der": 6,
+   "voz": "",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 4,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairnePissed4.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 1,
+   "der": 2,
+   "voz": "Units\\Human\\Kael\\KaelWhat1.wav",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 1,
+   "der": 2,
+   "voz": "",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 3,
+   "lado": "left",
+   "izq": 3,
+   "der": 2,
+   "voz": "Units\\Human\\Phoenix\\PhoenixWhat1.wav",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 3,
+   "der": 2,
+   "voz": "",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 4,
+   "lado": "left",
+   "izq": 4,
+   "der": 2,
+   "voz": "Units\\Human\\Kael\\KaelWhat3.wav",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 2,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 1,
+   "der": 2,
+   "voz": "",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 2,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 3,
+   "lado": "left",
+   "izq": 3,
+   "der": 2,
+   "voz": "",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 3,
+   "der": 2,
+   "voz": "Units\\Human\\Kael\\KaelReady1.wav",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenWhat1.wav",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Cairne\\CairneWhat3.wav",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 2,
+   "lado": "right",
+   "izq": 1,
+   "der": 2,
+   "voz": "Units\\Human\\Kael\\KaelWhat1.wav",
+   "nombre": "IVAN"
+  },
+  {
+   "celda": 7,
+   "lado": "left",
+   "izq": 7,
+   "der": 2,
+   "voz": "war3mapImported\\YetixUp01.mp3",
+   "nombre": "YETIX"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 2,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 8,
+   "lado": "right",
+   "izq": 1,
+   "der": 8,
+   "voz": "Units\\Undead\\Banshee\\BansheeWhat1.wav",
+   "nombre": "SHINIGAMI"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 8,
+   "voz": "Units\\Human\\TheCaptain\\CaptainWhat3.wav",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 5,
+   "der": 0,
+   "voz": "",
+   "nombre": "TAUREN"
+  },
+  {
+   "celda": 4,
+   "lado": "left",
+   "izq": 4,
+   "der": 0,
+   "voz": "Units\\Human\\Kael\\KaelWhat3.wav",
+   "nombre": "INVOKER"
+  },
+  {
+   "celda": 6,
+   "lado": "right",
+   "izq": 4,
+   "der": 6,
+   "voz": "war3mapImported\\LobSlec.mp3",
+   "nombre": "LOB"
+  },
+  {
+   "celda": 3,
+   "lado": "left",
+   "izq": 3,
+   "der": 6,
+   "voz": "Units\\Human\\Phoenix\\PhoenixWhat1.wav",
+   "nombre": "FÉNIX"
+  },
+  {
+   "celda": 5,
+   "lado": "left",
+   "izq": 5,
+   "der": 6,
+   "voz": "",
+   "nombre": "SOLDADO"
+  },
+  {
+   "celda": 1,
+   "lado": "left",
+   "izq": 1,
+   "der": 6,
+   "voz": "",
+   "nombre": "CAIRNE"
+  },
+  {
+   "celda": 0,
+   "lado": "right",
+   "izq": 1,
+   "der": 0,
+   "voz": "Units\\Orc\\Tauren\\TaurenReady1.wav",
+   "nombre": "TAUREN"
+  }
+ ]
+}

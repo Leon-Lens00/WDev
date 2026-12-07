@@ -104,3 +104,19 @@ Referencias comunitarias estudiadas, no presupuestos obligatorios:
 - https://xgm.guru/p/wc3/Zombi-rabotnik-hlU
 - https://www.hiveworkshop.com/threads/model-optimizer-v1-3-0.323265/
 - https://xgm.guru/p/wc3/WC3ModelBatchEditor-f7k
+
+## Decorado de terreno (06/12/2026, Dev Mission ajustar7b)
+
+Flujo para doodads estáticos o con balanceo: `Proyect/work/titulo-devmission-20261026/scripts/optimizar-decorado-v32u/`
+(war3-model lee y escribe; Blender 3.4 Decimate colapso por geoset; normal y grupo del vértice original más cercano,
+separando por normal para conservar aristas duras). Comparado en render, no en juego: tarjetas de hojas no se reducen;
+troncos/rocas/hierbas 40-50 %; fustes redondos se ven cuadrados al 60 %. Claves Hermite de balanceo a 30 fps pasan a
+lineales con 0,002 rad sin diferencia visible en la tolerancia. Sin prueba en juego todavía.
+
+## Claves de modelos ya optimizados («_opt») — 06/12/2026
+
+Al quitar claves de rotación comparando con la interpolación de las vecinas, normalizar **también** el cuaternión de
+la clave intermedia: los modelos pasados por otro optimizador traen cuaterniones de largo 0,996-0,999, el error medido
+sale de 0,08-0,18 rad y no se quita ninguna clave (leopardo de Torre AAA: 18 219 → 17 316 sin normalizar, 12 071
+normalizando). Soldar antes los vértices idénticos (posición, normal, UV y grupo) ahorra sin pérdida: Sideral
+bebasaurio 3120 → 1527 vértices. Script: Proyect/work/titulo-devmission-20261026/scripts/optimizar-unidades-v32v.sh.

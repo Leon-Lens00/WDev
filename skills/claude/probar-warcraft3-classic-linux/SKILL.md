@@ -29,6 +29,12 @@ Para modelos, mostrar primero el MDX y sus animaciones en un **visor 3D con cám
 - Comprobar visualmente que cargó el mapa correcto. Usar mensajes Win32 con HWND identificado para teclas/comandos breves cuando el auxiliar exista y funcione; si no, enfocar y usar entrada de escritorio con captura actual. No confundir códigos de teclas Linux y Win32.
 - Esperar condiciones observables con límite y sondeo breve; no encadenar pausas largas a ciegas. Informar del avance si el trabajo dura más de un minuto.
 
+- MangoHud (28/11/2026, Leon): las pruebas en el juego se lanzan siempre con MangoHud (`MANGOHUD=1`, FPS y memoria
+  del proceso). En Dev Mission lo aplica `scripts/lan-run.py`; en otros lanzadores, añadir `MANGOHUD=1` y
+  `MANGOHUD_CONFIG` con `fps,procmem,procmem_virt,ram`. Necesita `lib32-mangohud` (war3.exe es de 32 bits, DXVK/Vulkan).
+  Proton activa por defecto Large Address Aware (~4 GB); Windows sin parche se queda en 2 GB, así que una prueba aquí
+  no reproduce cierres por memoria de Windows salvo con `PROTON_FORCE_LARGE_ADDRESS_AWARE=0`.
+
 ## Evaluación y cierre
 
 - Exigir registros nuevos de esta ejecución, todos los archivos esperados, totales y controles. Una marca COMPLETE o un CHECK PASS de preparación no aprueba el producto. Buscar fallos y escenarios ausentes; un timeout es incompleto.

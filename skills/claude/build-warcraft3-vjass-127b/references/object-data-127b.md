@@ -33,6 +33,18 @@ Copia de metadata 1.27b local:
 - No hay nativa 1.27b para leer `ussc`: si el código lo necesita, registrar el
   valor por tipo desde `unitUI.slk`.
 
+## Escala de una unidad: modelo, selección y colisión juntas
+
+Indicación de Leon (23/11/2026): al agrandar una unidad (`usca`), **subir también su área de selección** (`ussc`)
+en la misma proporción. Si no, el círculo queda pequeño bajo un modelo grande y cuesta hacer clic en él.
+
+- Regla: `ussc nuevo = ussc base × (usca nuevo ÷ usca base)`. Tomar los dos valores base de `unitUI.slk` del tipo
+  original (o del objeto padre del w3u) y escribir ambos como **real (1)**.
+- Para unidades que luchan, escalar también `ucol` (unreal, 2) si el tamaño debe notarse en choques e impactos; el
+  tope del motor es 200 (`MaxCollisionRadius`). `SetUnitScale` en ejecución no cambia ni `ussc` ni `ucol`.
+- Las partículas del modelo no escalan con `usca`.
+- Comprobar en juego que el círculo abarca los pies del modelo (radio 36 × `ussc`).
+
 ## Collision size (`ucol`) y alcance nativo
 
 Medido en juego (TerrainDev, 26/10/2026), bisección a 0,25 de
@@ -77,3 +89,10 @@ Medido en juego (TerrainDev, 26/10/2026), bisección a 0,25 de
 2. Objeto abierto en el editor (escala/selección no a 0) o captura en juego del
    modelo completo, no sólo de partículas.
 3. Altura/visibilidad observadas en juego cuando dependan de nativas.
+
+## SetUnitAnimationByIndex: índice hasta 255 (sospecha fuerte, Dev Mission v31j-v31l)
+
+Un modelo de 404 secuencias elegido con `SetUnitAnimationByIndex` respondía bien en 0-201 y mostraba otra secuencia
+en 202-403 (barras de jefe y héroe con un número viejo). Tratar el índice como un byte: modelos de hasta 256
+secuencias y, si hace falta más, repartir en varios modelos/unidades (v31m: BarraC y BarraJ de 202 cada uno).
+Pendiente de confirmar en juego con la v31m.
