@@ -147,6 +147,12 @@ hallazgo nuevo.
   [personaje-nuevo.md](references/personaje-nuevo.md).
 - Raza de oleada nueva, variantes de comunes y élites, unidades importadas con voz al morir (ids con letra, tablas por
   id, construcción): [razas-y-variantes.md](references/razas-y-variantes.md).
+- Misión Secreta (rescate de 10), cuadro único e interruptores del juego simplificado de v33o (botín, linterna,
+  armas, técnicas): [mision-secreta-y-simplificacion.md](references/mision-secreta-y-simplificacion.md).
+- Selección de personaje con la cámara horizontal de v33r (cámara, píxeles a mundo, piezas por jugador, clics,
+  cierre, personaje nuevo): [seleccion-horizontal.md](references/seleccion-horizontal.md).
+- Poderes estilo Mega Man X de v34o-v34q (retirados en v34r) y técnicas Q W E R por mapas de v34r (mejoras de forma,
+  versión cargada, clones de la R, Tec_Lanzar; v34s cargadas aparte, gotas y mejoras propias del Tauren; v34t ×5 y niveles propios en los 9; v34u R normal a la mitad): [poderes-megaman-x.md](references/poderes-megaman-x.md).
 
 **Guía obligatoria:** todo lo que se implementa, añade o edita en el mapa se anota en la guía de `references/` que le
 corresponda (o en una nueva enlazada aquí) en la misma entrega: qué se tocó, dónde, cómo y lo que falló, para que la

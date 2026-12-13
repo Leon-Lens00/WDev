@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""v34w (09/12/2026): modelos de la tienda del menú de escenarios (Leon: botón abajo a la derecha; cuadro grande a la
+izquierda con los iconos por secciones; al pulsar uno, cuadro alto a la derecha con el icono en grande, información y
+comprar). Mismo método que seleccion_v34k.py: píxeles de la maqueta 1920×1080, billboard, la unidad centrada en
+(961, 432.323669) a la profundidad r con escala (0.544 / 718.18930543)·r (Sel_Modelo en el j).
+
+- TndPanel.mdl (unidad 'utP0', a 300, una por jugador): fondo opaco (TndFondo.blp) y cajas SupCaja del cuadro
+  izquierdo (590, 470, 1020 × 600) y derecho (1370, 470, 480 × 600), bandas de las tres secciones, marcos CellFrame
+  de los 14 iconos y del icono grande, y la caja verde de comprar.
+- TndBoton.mdl ('utB0', a 300, la misma para todos): caja dorada con el cofre, abajo a la derecha (1760, 760).
+- TndMarca.mdl ('utM0', a 278): marco dorado aditivo del icono elegido, centrado en el origen (se mueve con Sel_Mover).
+- TndHitI0..2.mdl (96 × 96, filas 285, 460 y 635), TndHitC.mdl (comprar, 280 × 70 a 700), TndHitB.mdl (botón,
+  230 × 76 a 760): placas de clic a 140 del ojo del menú (delante de las de los escenarios, a 150).
+- TndFondo.blp: azul muy oscuro, opaco.
+Las posiciones se repiten en el j (scripts/tienda_ui_v34w.j). Uso: tienda_v34w.py DIR_SALIDA
+"""
+import sys
+from pathlib import Path
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from blp_jpeg import blp_jpeg  # noqa: E402
+
+OUT = Path(sys.argv[1])
+OUT.mkdir(parents=True, exist_ok=True)
+KX = 0.544 / 718.18930543
+KZ = 0.302 / 387.73819261
+KV = KZ / KX
+CX, CY = 961., 432.323669
+OJO_MENU = 1117.
+R_HIT = 140.
+N = (1, 0, 0)
+
+IZQ = (590., 470., 1020., 600.)
+DER = (1370., 470., 480., 600.)
+FILAS = [285., 460., 635.]
+BANDAS = [205., 380., 555.]
+SLOTS = [4, 2, 8]
+GRANDE = (1370., 300.)
+COMPRA = (1370., 700., 280., 70.)
+BOTON = (1760., 760., 230., 76.)
+
+
+def slot_px(j):
+    return 170. + 118. * j
+
+
+def f(x):
+    s = '%.4f' % x
+    s = s.rstrip('0').rstrip('.')
+    return '0' if s in ('-0', '') else s
+
+
+def bgr(r, g, b):
+    return (b / 255., g / 255., r / 255.)
+
+
+def extent(a, b, c):
+    r = (a * a + b * b + c * c) ** 0.5
+    return '\tMinimumExtent { %s, %s, %s },\n\tMaximumExtent { %s, %s, %s },\n\tBoundsRadius %s,\n' % (
+        f(-a), f(-b), f(-c), f(a), f(b), f(c), f(r))
+
+
+def modelo(nombre, texturas, materiales, quads, billboard, ext):
+    """quads: (material, [4 vértices], normal, color o None[, uv]). materiales: (textura, prioridad, filtro, dos caras)."""
+    o = ['// Dev Mission v34w: %s (scripts/tienda_v34w.py).\n' % nombre,
+         'Version {\n\tFormatVersion 800,\n}\n',
+         'Model "%s" {\n\tNumGeosets %d,\n\tNumGeosetAnims %d,\n\tNumBones 1,\n\tBlendTime 0,\n' % (
+             nombre, len(quads), len(quads)), ext, '}\n',
+         'Sequences 1 {\n\tAnim "Stand" {\n\t\tInterval { 0, 1000 },\n' + ext.replace('\t', '\t\t') + '\t}\n}\n']
+    o.append('Textures %d {\n' % len(texturas))
+    o += ['\tBitmap {\n\t\tImage "%s",\n\t}\n' % t for t in texturas]
+    o.append('}\nMaterials %d {\n' % len(materiales))
+    for tex, pr, filtro, dos in materiales:
+        o.append('\tMaterial {\n\t\tPriorityPlane %d,\n\t\tLayer {\n\t\t\tFilterMode %s,\n\t\t\tUnshaded,\n%s'
+                 '\t\t\tUnfogged,\n\t\t\tstatic TextureID %d,\n\t\t}\n\t}\n' % (
+                     pr, filtro, '\t\t\tTwoSided,\n' if dos else '', tex))
+    o.append('}\n')
+    for q in quads:
+        m, v, n = q[0], q[1], q[2]
+        uv = q[4] if len(q) > 4 else (0., 0., 1., 1.)
+        o.append('Geoset {\n\tVertices 4 {\n' + ''.join('\t\t{ %s, %s, %s },\n' % tuple(map(f, p)) for p in v) + '\t}\n')
+        o.append('\tNormals 4 {\n' + ('\t\t{ %s, %s, %s },\n' % tuple(map(f, n))) * 4 + '\t}\n')
+        u0, v0, u1, v1 = map(f, uv)
+        o.append('\tTVertices 4 {\n\t\t{ %s, %s },\n\t\t{ %s, %s },\n\t\t{ %s, %s },\n\t\t{ %s, %s },\n\t}\n' % (
+            u0, v0, u0, v1, u1, v1, u1, v0))
+        o.append('\tVertexGroup {\n' + '\t\t0,\n' * 4 + '\t}\n')
+        o.append('\tFaces 1 6 {\n\t\tTriangles {\n\t\t\t{ 3, 0, 1, 1, 2, 3 },\n\t\t}\n\t}\n')
+        o.append('\tGroups 1 1 {\n\t\tMatrices { 0 },\n\t}\n')
+        o.append(ext + '\tAnim {\n' + ext.replace('\t', '\t\t') + '\t}\n')
+        o.append('\tMaterialID %d,\n\tSelectionGroup 0,\n}\n' % m)
+    for g, q in enumerate(quads):
+        col = q[3]
+        o.append('GeosetAnim {\n\tstatic Alpha 1,\n')
+        if col:
+            o.append('\tstatic Color { %s, %s, %s },\n' % tuple(f(c) for c in col))
+        o.append('\tGeosetId %d,\n}\n' % g)
+    o.append('Bone "bone_root" {\n\tObjectId 0,\n\tGeosetId Multiple,\n\tGeosetAnimId None,\n%s}\n' % (
+        '\tBillboarded,\n' if billboard else ''))
+    o.append('PivotPoints 1 {\n\t{ 0, 0, 0 },\n}\n')
+    (OUT / (nombre + '.mdl')).write_text(''.join(o), encoding='ascii', newline='\r\n')
+    print('%s: %d cuadros' % (nombre, len(quads)))
+
+
+def pantalla(px, py, w, h):
+    """Cuadro de pantalla (billboard: X hacia la cámara, Y a la derecha, Z arriba) en píxeles de la maqueta."""
+    cy, cz, hw, hh = px - CX, (CY - py) * KV, w / 2., h * KV / 2.
+    return [(0, cy - hw, cz + hh), (0, cy - hw, cz - hh), (0, cy + hw, cz - hh), (0, cy + hw, cz + hh)]
+
+
+def caja9(mat, px, py, w, h, col, tw, th, mt, pxt):
+    m = mt * pxt
+    xs = [px - w / 2., px - w / 2. + m, px + w / 2. - m, px + w / 2.]
+    ys = [py - h / 2., py - h / 2. + m, py + h / 2. - m, py + h / 2.]
+    us, vs = [0., mt / tw, 1. - mt / tw, 1.], [0., mt / th, 1. - mt / th, 1.]
+    q = []
+    for j in range(3):
+        for i in range(3):
+            q.append((mat, pantalla((xs[i] + xs[i + 1]) / 2., (ys[j] + ys[j + 1]) / 2., xs[i + 1] - xs[i],
+                                    ys[j + 1] - ys[j]), N, col, (us[i], vs[j], us[i + 1], vs[j + 1])))
+    return q
+
+
+def sup(px, py, w, h, col):
+    return caja9(1, px, py, w, h, col, 512., 64., 8., 2.34)
+
+
+AZUL = bgr(140, 200, 255)
+BANDA = bgr(90, 130, 190)
+VERDE = bgr(120, 255, 150)
+ORO = bgr(255, 205, 90)
+
+# Panel: fondo opaco algo dentro de cada caja (las esquinas redondeadas de SupCaja quedan por encima).
+TEX = ['war3mapImported\\TndFondo.blp', 'war3mapImported\\SupCaja.blp', 'war3mapImported\\CellFrame.blp']
+MAT = [(0, 0, 'None', False), (1, 1, 'Blend', False), (2, 2, 'Blend', False)]
+Q = []
+for px, py, w, h in (IZQ, DER):
+    Q.append((0, pantalla(px, py, w - 10., h - 10.), N, None))
+for px, py, w, h in (IZQ, DER):
+    Q += sup(px, py, w, h, AZUL)
+for y in BANDAS:
+    Q += sup(IZQ[0], y, IZQ[2] - 40., 36., BANDA)
+for fila, n in zip(FILAS, SLOTS):
+    for j in range(n):
+        Q.append((2, pantalla(slot_px(j), fila, 100., 100.), N, None))
+Q.append((2, pantalla(GRANDE[0], GRANDE[1], 164., 164.), N, None))
+Q += sup(*COMPRA, VERDE)
+modelo('TndPanel', TEX, MAT, Q, True, extent(1, 1100, 700))
+
+# Botón de la tienda (todos lo ven).
+TEXB = ['war3mapImported\\TndFondo.blp', 'war3mapImported\\SupCaja.blp', 'war3mapImported\\CellFrame.blp',
+        'ReplaceableTextures\\CommandButtons\\BTNChestOfGold.blp']
+MATB = [(0, 0, 'None', False), (1, 1, 'Blend', False), (2, 3, 'Blend', False), (3, 2, 'Blend', False)]
+bx, by, bw, bh = BOTON
+QB = [(0, pantalla(bx, by, bw - 10., bh - 10.), N, None)] + sup(bx, by, bw, bh, ORO)
+QB += [(3, pantalla(bx - 78., by, 52., 52.), N, None), (2, pantalla(bx - 78., by, 62., 62.), N, None)]
+modelo('TndBoton', TEXB, MATB, QB, True, extent(1, 1100, 700))
+
+# Marco del elegido: centrado en el origen (pantalla en CX, CY).
+modelo('TndMarca', ['war3mapImported\\CellFrame.blp'], [(0, 0, 'Additive', False)],
+       [(0, pantalla(CX, CY, 116., 116.), N, ORO)], True, extent(1, 80, 80))
+
+
+def placa(nombre, wpx, hpx, py):
+    """Placa de clic vertical a R_HIT delante del ojo del menú: ancho/alto en píxeles, centro a la altura de py."""
+    hw, hh = wpx * KX * R_HIT / 2., hpx * KZ * R_HIT / 2.
+    zc = OJO_MENU + (CY - py) * KZ * R_HIT
+    v = [(-hw, 0, zc + hh), (-hw, 0, zc - hh), (hw, 0, zc - hh), (hw, 0, zc + hh)]
+    modelo(nombre, ['war3mapImported\\TitleHit.blp'], [(0, 0, 'Blend', True)], [(0, v, (0, -1, 0), None)], False,
+           extent(hw, 1, zc + hh))
+
+
+for i, fila in enumerate(FILAS):
+    placa('TndHitI%d' % i, 96., 96., fila)
+placa('TndHitC', COMPRA[2], COMPRA[3], COMPRA[1])
+placa('TndHitB', BOTON[2], BOTON[3], BOTON[1])
+
+# Fondo: azul muy oscuro con un leve degradado vertical (opaco).
+im = Image.new('RGBA', (64, 64))
+px = im.load()
+for y in range(64):
+    k = y / 63.
+    for x in range(64):
+        px[x, y] = (int(round(14 - 6 * k)), int(round(20 - 8 * k)), int(round(36 - 14 * k)), 255)
+(OUT / 'TndFondo.blp').write_bytes(blp_jpeg(im, 90))
+print('TndFondo.blp 64×64')
