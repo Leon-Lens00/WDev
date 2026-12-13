@@ -6,6 +6,8 @@ del juego (MPQ, objetos w3u, modelos MDX, texturas BLP), editor de interfaz y an
 
 El proyecto principal es **Dev Mission**, un mapa cooperativo de oleadas con selección de escenarios al estilo Mega Man X.
 
+![Selección de escenario de Dev Mission](docs/capturas/10-seleccion-escenario-2026-12.jpg)
+
 ## Dev Mission
 
 Mapa cooperativo para hasta 4 jugadores (también en LAN) construido versión a versión (v12 → v36).
@@ -19,6 +21,18 @@ Mapa cooperativo para hasta 4 jugadores (también en LAN) construido versión a 
 - **Música por escenario** y por nivel de la Torre, normalizada por energía (RMS) para un volumen parejo.
 - Trabajo fino con los límites del motor 1.27b: tope de 100 texttags, cierres por cadenas de `elseif`, memoria de
   Proton/Windows, 8 luces, orden de dibujo de lo translúcido, sincronía en multijugador (`GetLocalPlayer`).
+
+### Evolución (octubre → diciembre de 2026)
+
+Capturas tomadas durante las pruebas, en orden de fecha.
+
+| | |
+|---|---|
+| ![Título](docs/capturas/01-titulo-2026-10.jpg) **Oct.** Pantalla de título | ![Primera arena](docs/capturas/02-primera-arena-2026-11.jpg) **Nov.** Primera arena y HUD |
+| ![Aviso de jefe](docs/capturas/03-jefe-warning-2026-11.jpg) **Nov.** Aviso de jefe | ![Tienda de cartas](docs/capturas/04-tienda-cartas-2026-11.jpg) **Nov.** Tienda de cartas entre waves |
+| ![Técnicas](docs/capturas/05-tecnicas-2026-11.jpg) **Nov.** Técnicas con misiles | ![Jefe con Cairne](docs/capturas/06-jefe-cairne-2026-11.jpg) **Nov.** Presentación de jefe con HUD propio |
+| ![Diálogo](docs/capturas/07-dialogo-2026-12.jpg) **Dic.** Diálogos entre personajes | ![Terreno del viaje](docs/capturas/08-terreno-viaje-2026-12.jpg) **Dic.** Terreno del viaje con varias arenas |
+| ![Selección de personaje](docs/capturas/09-seleccion-personaje-2026-12.jpg) **Dic.** Selección de personaje | ![Tienda del menú](docs/capturas/11-tienda-menu-2026-12.jpg) **Dic.** Tienda de poderes en el menú |
 
 ### Cómo se construye una versión
 
